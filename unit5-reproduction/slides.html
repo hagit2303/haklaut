@@ -114,6 +114,14 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
 .flow.v{flex-direction:column;align-items:stretch;gap:12px}.flow.v .ar{display:none}.flow.v .st{text-align:right;font-size:34px;padding:14px 22px}.flow.v .st i{display:inline-block;font-size:38px;margin:0 0 0 14px;color:var(--c,var(--grn))}
 .gl b::after{content:" · ";color:var(--mut)}
 @media (orientation:portrait) and (max-width:760px){#app::before{content:"📱↻ סובבו את הטלפון לרוחב כדי לראות את השקף בגדול";position:fixed;top:60px;left:12px;right:12px;text-align:center;color:#f5e9c8;font:700 17px var(--fb);z-index:5}}
+.expl{display:none}
+#xb{all:unset;position:absolute;top:2px;left:70px;cursor:pointer;background:var(--blu);color:#fff;border-radius:0 0 18px 18px;padding:4px 26px 6px;font-size:26px;font-weight:800;display:none;z-index:30}
+#xb.on{display:inline-block}
+#xp{position:absolute;inset:180px 70px 90px 70px;background:#fffdf6;border:5px solid var(--blu);border-radius:28px;padding:34px 46px;z-index:29;display:none;overflow:auto;direction:rtl;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+#xp.show{display:block}
+#xp h4{font-size:40px;color:var(--blu);margin-bottom:14px}
+#xp p{font-size:38px;line-height:1.55;margin-bottom:16px}
+#xp b{color:var(--org)}
 </style></head>
 <body>
 <div id="app"><div id="view"><div id="stage">
@@ -180,6 +188,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
   <div class="wow" style="margin-top:26px">💡 למה זה חשוב לחקלאי? רק ברבייה זוויגית נוצרים צירופים חדשים של תכונות. <b>על זה בנוי כל הטיפוח:</b> בוחרים זכר ונקבה טובים, ומקבלים צאצאים טובים יותר.</div>
  </div>
+ <div class="expl"><p>ב<b>רבייה זוויגית (מינית)</b> משתתפים שני הורים. כל הורה תורם תא רבייה (גמטה): תא זרע מהזכר וביצית מהנקבה. בהפריה הם מתאחדים לזיגוטה, ומהזיגוטה מתפתח הצאצא. כל צאצא מקבל צירוף חדש של תכונות משני ההורים, ולכן הצאצאים שונים מההורים ושונים זה מזה. כך מתרבות כל חיות המשק.</p>
+<p>ב<b>רבייה אל־זוויגית</b> יש הורה אחד, והצאצאים נוצרים בחלוקות מיטוזה. לכן הם זהים להורה מבחינה גנטית. כך מתרבים חיידקים וצמחים רבים (ייחורים, פקעות).</p>
+<p>ב<b>רביית בתולין</b> ביצית מתפתחת לצאצא בלי הפריה, למשל זכרי הדבורים וכנימות עלים. אין בה תא זרע, ולכן היא <b>לא</b> כלי לטיפוח בעלי חיים במשק.</p></div>
  
 </section>
 <section data-id="n_mit" class="slide" data-title="מיטוזה שלב אחר שלב">
@@ -197,6 +208,36 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="card" style="flex:1;--c:var(--org)"><h3>🌱 רבייה אל־זוויגית</h3><p>מבוססת על מיטוזה, ולכן הצאצאים זהים להורה ולאחים שלהם.</p></div>
   </div>
  </div>
+ <div class="expl"><p><b>מיטוזה</b> היא חלוקת תא שבה מתא אחד נוצרים שני תאים זהים. לפני החלוקה התא מכפיל את כל ה־DNA שלו, ולכן כל תא בת מקבל עותק מלא של כל הכרומוזומים.</p>
+<p>בפרה בכל תא גוף יש 60 כרומוזומים (30 זוגות). אחרי מיטוזה בכל אחד משני התאים יש שוב 60. <b>מספר הכרומוזומים לא משתנה.</b></p>
+<p>כל הגדילה של העגל, מהזיגוטה ועד פרה של 650 ק"ג, היא תוצאה של מיליארדי חלוקות מיטוזה. גם ריפוי פצע והתחדשות העור והרירית במעי מתרחשים בעזרת מיטוזה.</p></div>
+ 
+</section>
+
+<section data-id="m_mitdet" class="slide" data-title="מיטוזה בפירוט">
+ <div class="bar">🔬 מיטוזה בפירוט: מה קורה בתוך התא?</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="col" style="flex:1.25;gap:10px">
+    <div class="flow v" style="--c:var(--grn)">
+     <div class="st"><i>0</i> <b>לפני החלוקה:</b> ה־DNA מוכפל. מעכשיו כל כרומוזום בנוי משתי <b class="k">כרומטידות</b> זהות, מחוברות בצנטרומר.</div>
+     <div class="st"><i>1</i> ה־DNA, שהיה פרוש בגרעין, מתקפל ומתקצר, והכרומוזומים נראים במיקרוסקופ. <b>מעטפת הגרעין מתפרקת.</b></div>
+     <div class="st"><i>2</i> מהצנטריולים יוצאים סיבי חלבון ויוצרים את <b class="k">הכישור</b>. הסיבים נצמדים לכל כרומוזום.</div>
+     <div class="st"><i>3</i> הכרומוזומים מסתדרים בשורה במרכז התא. הסיבים מתקצרים, והכרומטידות של כל כרומוזום נמשכות לשני קצוות התא.</div>
+     <div class="st" style="background:#e3efdc"><i>4</i> סביב כל קבוצה נוצרת מעטפת גרעין חדשה, והתא מתחלק לשניים.</div>
+    </div>
+   </div>
+   <div class="col" style="flex:.75;gap:16px">
+    <div class="card" style="--c:var(--blu)"><h3>🔢 מספר כרומוזומים (2n)</h3>
+     <table class="tb" style="font-size:30px"><tr><td>🐄 פרה</td><td class="num">60</td></tr><tr><td>🐐 עז</td><td class="num">60</td></tr><tr><td>🐑 כבשה</td><td class="num">54</td></tr><tr><td>🧍 אדם</td><td class="num">46</td></tr></table>
+     <p style="font-size:27px;margin-top:8px">בכל תא גוף יש שני סטים של כרומוזומים, אחד מהאם ואחד מהאב: תא <b>דיפלואידי</b>.</p></div>
+    <div class="wow" style="font-size:31px">✅ התוצאה: 2 תאים <b>זהים</b> זה לזה ולתא המקור, בכל אחד 60 כרומוזומים</div>
+   </div>
+  </div>
+ </div>
+ <div class="expl"><p>בתא שלא מתחלק ה־DNA פרוש בגרעין כמו חוטים דקים. לפני החלוקה ה־DNA מוכפל, ואז כל כרומוזום בנוי משני עותקים זהים, <b>כרומטידות</b>, המחוברות בנקודה אחת (צנטרומר).</p>
+<p>בתחילת המיטוזה הכרומוזומים מתקפלים ומתקצרים, ואפשר לראות אותם במיקרוסקופ. מעטפת הגרעין מתפרקת. מהצנטריולים יוצאים סיבי חלבון שיוצרים את <b>הכישור</b>, והסיבים נצמדים לכרומוזומים.</p>
+<p>הכרומוזומים מסתדרים בשורה במרכז התא. הסיבים מתקצרים, ושתי הכרומטידות של כל כרומוזום נמשכות לשני צדדים מנוגדים. סביב כל קבוצה נוצרת מעטפת גרעין חדשה, והתא נחלק לשניים. כל תא בת קיבל כרומטידה אחת מכל כרומוזום, כלומר עותק שלם של המידע התורשתי.</p></div>
  
 </section>
 <section data-id="n_mei" class="slide" data-title="מיוזה שלב אחר שלב">
@@ -214,6 +255,31 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="card" style="flex:1;--c:var(--org)"><h3>🎲 למה כל תא מין שונה?</h3><p>השחלוף והחלוקה של הזוגות בצירופים שונים יוצרים תאי מין שונים זה מזה.</p></div>
   </div>
  </div>
+ <div class="expl"><p><b>מיוזה</b> היא חלוקת הפחתה. היא מתרחשת רק באשכים ובשחלות, ובה נוצרים תאי הרבייה. בסוף המיוזה בכל תא יש <b>חצי</b> ממספר הכרומוזומים: בפרה 30 במקום 60.</p>
+<p>במיוזה יש שתי חלוקות. בחלוקה הראשונה בני כל זוג כרומוזומים נפרדים זה מזה. בחלוקה השנייה נפרדות הכרומטידות. מתא אחד נוצרים 4 תאים.</p>
+<p>כשתא זרע (30) מפרה ביצית (30) נוצרת זיגוטה עם 60 כרומוזומים, כמו בהורים. כך מספר הכרומוזומים נשמר קבוע מדור לדור.</p></div>
+ 
+</section>
+
+<section data-id="m_meidet" class="slide" data-title="מיוזה בפירוט">
+ <div class="bar">⚪ מיוזה בפירוט: חלוקת הפחתה</div>
+ <div class="body">
+  <div class="flow" style="margin-bottom:22px;--c:var(--pink)">
+   <div class="st">תא אם באשך או בשחלה<br><span class="num">60</span> (2n)</div><div class="ar">⬅</div>
+   <div class="st">ה־DNA מוכפל, בני כל זוג נצמדים ומחליפים קטעים (<b>שחלוף</b>)</div><div class="ar">⬅</div>
+   <div class="st"><b>חלוקה 1:</b> בני הזוג נפרדים<br>2 תאים, <span class="num">30</span> בכל אחד</div><div class="ar">⬅</div>
+   <div class="st" style="background:#f7dde8"><b>חלוקה 2:</b> הכרומטידות נפרדות<br>4 תאים, <span class="num">30</span> (n)</div>
+  </div>
+  <div class="row" style="gap:24px">
+   <div class="card" style="flex:1;--c:var(--blu)"><h3>🐂 באשך</h3><p>מכל תא אם נוצרים <b class="k">4 תאי זרע</b>. היצירה נמשכת כל החיים, מהבגרות המינית.</p></div>
+   <div class="card" style="flex:1;--c:var(--pink)"><h3>🐄 בשחלה</h3><p>מכל תא אם נוצרת <b class="k">ביצית אחת</b> גדולה ועוד 3 תאים קטנים (גופיפי קוטב) שמתנוונים. כמעט כל הציטופלסמה עוברת לביצית.</p></div>
+   <div class="card" style="flex:1;--c:var(--grn)"><h3>🎲 למה כל תא זרע שונה?</h3><p>בחלוקה 1 כל זוג נפרד באקראי, ויש שחלוף. בפרה יש 30 זוגות, ולכן יותר ממיליארד צירופים אפשריים.</p></div>
+  </div>
+  <div class="wow" style="margin-top:20px;font-size:32px;text-align:center">💡 בלי מיוזה, בכל הפריה מספר הכרומוזומים היה מוכפל: 60 + 60 = 120</div>
+ </div>
+ <div class="expl"><p>בתחילת המיוזה ה־DNA מוכפל, ושני הכרומוזומים של כל זוג (אחד מהאם ואחד מהאב) נצמדים זה לזה ומחליפים קטעים. התהליך נקרא <b>שחלוף</b>, ובעקבותיו כל כרומוזום הוא "פסיפס" של שני ההורים.</p>
+<p>בחלוקה הראשונה כל זוג נפרד באופן אקראי, בלי קשר לזוגות האחרים. בפרה יש 30 זוגות, ולכן מספר הצירופים האפשריים גדול ממיליארד. זו הסיבה שכל תא זרע וכל ביצית שונים, ושני עגלים מאותם הורים לא זהים.</p>
+<p>באשך כל תא אם נותן 4 תאי זרע, והיצירה נמשכת כל החיים. בשחלה החלוקה לא שווה: נוצרת ביצית אחת גדולה עם כמעט כל הציטופלסמה, ועוד שלושה תאים קטנים (גופיפי קוטב) שמתנוונים.</p></div>
  
 </section>
 <section data-id="k19" class="slide" data-title="מיטוזה ומיוזה">
@@ -229,8 +295,10 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
   <div class="wow" style="margin-top:24px;font-size:36px;text-align:center">🐂 תא זרע <span class="num">30</span> + 🥚 ביצית <span class="num">30</span> = זיגוטה <span class="num">60</span> 🐮</div>
   <button class="reveal" style="margin-top:18px">🤔 למה עגל לא זהה לאחים שלו? (לחצו לתשובה)</button>
-  <div class="ans wow" style="font-size:31px">במיוזה הכרומוזומים מתחלקים בין התאים בצירופים שונים, ולכן כל תא זרע וכל ביצית שונים. כך כל צאצא מקבל צירוף חדש של תכונות, וזה הבסיס לטיפוח (שקף 52).</div>
+  <div class="ans wow" style="font-size:31px">במיוזה הכרומוזומים מתחלקים בין התאים בצירופים שונים, ולכן כל תא זרע וכל ביצית שונים. כך כל צאצא מקבל צירוף חדש של תכונות, וזה הבסיס לטיפוח (שקף 71).</div>
  </div>
+ <div class="expl"><p>שתי החלוקות מתחילות בתא עם 60 כרומוזומים, אבל התוצאה שונה. <b>מיטוזה</b>: חלוקה אחת, 2 תאים, 60 בכל תא, התאים זהים. <b>מיוזה</b>: שתי חלוקות, 4 תאים, 30 בכל תא, כל תא שונה.</p>
+<p>מיטוזה מתרחשת בכל תאי הגוף, ובה העגל גדל. מיוזה מתרחשת רק באשך ובשחלה, ובה נוצרים תאי זרע וביציות. בהפריה 30 + 30 = 60.</p></div>
  
 </section>
 <section data-id="n_mq" class="slide" data-title="🎮 שאלה: מיטוזה או מיוזה?">
@@ -251,6 +319,64 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    </div>
   </div>
  </div>
+ 
+</section>
+
+<section data-id="m_gametes" class="slide" data-title="תא זרע מול ביצית">
+ <div class="bar">🥚 תא זרע מול ביצית: מה ההבדל?</div>
+ <div class="body" style="top:180px">
+  <table class="tb">
+   <tr><th style="width:22%">קריטריון</th><th style="width:39%">🐂 תא זרע</th><th>🐄 ביצית</th></tr>
+   <tr><td>גודל</td><td>זעיר: ראש וזנב (שוטון)</td><td>גדולה פי אלפים בנפח, עגולה, עטופה בתאים</td></tr>
+   <tr><td>תנועה</td><td>נע בעזרת הזנב (<b>ניידת</b>)</td><td>לא נעה בעצמה (<b>נייחת</b>). ריסים בחצוצרה מזיזים אותה</td></tr>
+   <tr><td>מה יש בתא?</td><td>מיטוכונדריות רבות בצוואר: אנרגיה לתנועה. בראש: אנזימים לחדירה</td><td>חומרי תשמורת (מזון) לימים הראשונים של העובר</td></tr>
+   <tr><td>מספר כרומוזומים</td><td class="num">30 (n)</td><td class="num">30 (n)</td></tr>
+   <tr><td>כמות</td><td>מיליארדים בכל הזלפה</td><td>בדרך כלל ביצית אחת בכל ביוץ</td></tr>
+   <tr><td>מתי נוצרים</td><td>כל הזמן, מהבגרות המינית ועד סוף החיים</td><td>עגלה נולדת עם מאות אלפי ביציות לא בשלות. מהבגרות מבשילה ביצית אחת בכל מחזור</td></tr>
+  </table>
+  <button class="reveal" style="margin-top:16px">🤔 סוס וחמורה הזדווגו ונולד פרד. למה לפרד אין צאצאים?</button>
+  <div class="ans">בדרך כלל הפריה מתרחשת רק בין תאי זרע וביציות של אותו מין: הם מזהים זה את זה בעזרת קולטנים מיוחדים בקרום. במינים קרובים, כמו סוס וחמור, לפעמים יש הפריה, אבל הכרומוזומים של הפרד לא מסתדרים בזוגות במיוזה, ולכן הוא עקר.</div>
+ </div>
+ <div class="expl"><p>תא הזרע והביצית הם שני תאי רבייה, ובשניהם 30 כרומוזומים, אבל הם שונים מאוד במבנה. <b>תא הזרע</b> קטן מאוד, בנוי מראש, צוואר וזנב (שוטון), והוא נע בעזרת הזנב. בצוואר יש הרבה מיטוכונדריות, והן מספקות אנרגיה לתנועה. בראש יש שקיק עם אנזימים, והם מפרקים את מעטפת הביצית בזמן ההפריה.</p>
+<p><b>הביצית</b> גדולה, עגולה, ואינה נעה בעצמה. בתוכה יש חומרי תשמורת, והעובר משתמש בהם בימים הראשונים אחרי ההפריה. ביצית אחת יוצאת מהשחלה בכל ביוץ, ואילו בהזלפה אחת של פר יש מיליארדי תאי זרע.</p>
+<p>הפריה מתרחשת בדרך כלל רק בין תאי רבייה מאותו מין, כי על הקרום יש קולטנים מיוחדים שמזהים זה את זה. בין מינים קרובים מאוד, כמו סוס וחמור, יכולה להיות הפריה, אבל הצאצא (פרד) עקר.</p></div>
+ 
+</section>
+
+<section data-id="m_bird" class="slide" data-title="יונק מול עוף">
+ <div class="bar">🐔 להשוואה: למה בביצה של עוף יש חלמון ענק?</div>
+ <div class="body">
+  <div class="row" style="gap:24px">
+   <div class="card" style="flex:1;--c:var(--pink)"><h3>🐄 יונק (פרה, כבשה)</h3><ul class="pts sm" style="--c:var(--pink)"><li>ביצית זעירה, כמעט בלי חלמון</li><li>ההפריה בחצוצרה, העובר מתפתח ב<b>רחם</b></li><li>העובר מקבל מזון וחמצן מהאם דרך <b>השליה</b></li><li>אשכים בשק מחוץ לבטן · בלוטות נלוות · פין</li></ul></div>
+   <div class="card" style="flex:1;--c:var(--org)"><h3>🐔 עוף (תרנגולת)</h3><ul class="pts sm" style="--c:var(--org)"><li>"ביצית" = החלמון. חלמון גדול: מאגר המזון היחיד של העובר עד הבקיעה</li><li>רק השחלה <b>השמאלית</b> מפותחת. אין רחם של יונק: צינור הטלה</li><li>העובר מתפתח <b>מחוץ לגוף</b>, בביצה</li><li>אשכים בתוך הבטן · אין בלוטות נלוות · ביב</li></ul></div>
+  </div>
+  <table class="tb" style="font-size:26px;margin-top:18px"><tr><th>חלק בצינור ההטלה</th><th>משפך</th><th>מגנום</th><th>מיצר</th><th>רחם (בלוטת הקליפה)</th><th>נרתיק</th></tr>
+   <tr><td>מה קורה בו</td><td>הפריה</td><td>חלבון</td><td>קרומים</td><td>קליפה, כ־20 שעות</td><td>הטלה, אחסון תאי זרע</td></tr></table>
+ </div>
+ <div class="expl"><p>בביצית של יונק יש מעט מאוד חלמון. העובר מתפתח ברחם האם, ואחרי כמה שבועות נוצרת שליה. דרך השליה העובר מקבל מהאם מזון וחמצן כל ההיריון.</p>
+<p>בעוף העובר מתפתח בביצה מחוץ לגוף האם, ואין לו קשר אליה אחרי ההטלה. כל המזון שהעובר משתמש בו עד הבקיעה נמצא בחלמון ובחלבון. לכן החלמון בביצת העוף גדול מאוד.</p>
+<p>גם מבנה המערכת שונה. בתרנגולת מפותחות רק השחלה והצינור השמאליים, ובצינור ההטלה יש חמישה חלקים: במשפך מתרחשת ההפריה, במגנום נוצר החלבון, במיצר הקרומים, ב"רחם" הקליפה ובנרתיק מתבצעת ההטלה. בתרנגול האשכים בתוך הבטן, אין בלוטות נלוות, והזרע יוצא דרך הביב.</p></div>
+ 
+</section>
+
+<section data-id="m_unity" class="slide" data-title="אחידות ושוני">
+ <div class="bar">🧩 עיקרון האחידות והשוני במערכות הרבייה</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="card" style="flex:1;--c:var(--grn)"><h3>🟰 מה זהה בכל היונקים?</h3>
+    <ul class="pts" style="--c:var(--grn)"><li><b>בלוטות מין</b>: אשכים / שחלות. בהן נוצרים תאי רבייה והורמוני מין</li><li><b>צינורות</b> שמובילים את תאי הרבייה</li><li><b>מקום מפגש</b> לתאי הרבייה: החצוצרה</li><li><b>רחם</b>: בו מתפתח העובר</li><li><b>פתח מין</b> חיצוני</li></ul></div>
+   <div class="card" style="flex:1.15;--c:var(--pink)"><h3>↔️ פרה מול אישה: אותו מבנה, פרטים שונים</h3>
+    <table class="tb" style="font-size:28px"><tr><th></th><th>🐄 פרה</th><th>🧍‍♀️ אישה</th></tr>
+     <tr><td>רחם</td><td>גוף קצר ו<b>שתי קרניים</b>. העובר מתפתח בקרן</td><td>גוף רחם אחד בצורת אגס</td></tr>
+     <tr><td>מחזור</td><td>מחזור ייחום, <span class="num">21</span> יום, בלי דימום וסת</td><td>מחזור חודשי, כ־<span class="num">28</span> יום, עם וסת</td></tr>
+     <tr><td>התנהגות</td><td>מקבלת זכר רק בייחום</td><td>אין ייחום גלוי</td></tr>
+     <tr><td>היריון</td><td>כ־<span class="num">283</span> יום</td><td>כ־<span class="num">280</span> יום</td></tr></table></div>
+  </div>
+  <div class="wow" style="margin-top:22px;font-size:32px">💡 ההורמונים זהים בפרה, בכבשה ובאדם: GnRH, FSH, LH, אסטרוגן, פרוגסטרון וטסטוסטרון</div>
+ </div>
+ <div class="expl"><p>לכל היונקים יש מערכת רבייה עם אותם רכיבים: בלוטות מין (אשכים או שחלות) שבהן נוצרים תאי רבייה והורמוני מין; צינורות שמובילים את תאי הרבייה; מקום שבו נפגשים תא הזרע והביצית (החצוצרה); רחם שבו מתפתח העובר; ופתח חיצוני. זה עיקרון <b>האחידות</b>.</p>
+<p>עם זאת, הצורה והפרטים שונים בין המינים: עיקרון <b>השוני</b>. ברחם של הפרה יש גוף קצר ושתי קרניים ארוכות, והעובר מתפתח באחת הקרניים. באישה יש רחם אחד בצורת אגס. בפרה יש מחזור ייחום של 21 יום בלי וסת, ובאישה מחזור חודשי של כ־28 יום עם וסת.</p>
+<p>ההורמונים זהים בכל היונקים, ולכן מה שלומדים בביולוגיה על מערכת הרבייה באדם עוזר להבין את הפרה.</p></div>
  
 </section>
 <section data-id="k5" class="slide" data-title="מערכת הרבייה של הפרה">
@@ -304,6 +430,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    </div>
   </div>
  </div>
+ <div class="expl"><p>הביציות נוצרות ומבשילות ב<b>שחלות</b>, בתוך שלפוחיות מלאות נוזל שנקראות <b>זקיקים</b>. בזמן הביוץ הזקיק הבשל נקרע, והביצית יוצאת ונקלטת ב<b>משפך</b>, החלק העליון והרחב של ה<b>חצוצרה</b>. בחצוצרה נפגשים תא הזרע והביצית, ושם מתרחשת ההפריה.</p>
+<p>מהחצוצרה העובר עובר ל<b>קרן הרחם</b>. ברחם של הפרה יש שתי קרניים וגוף קצר, והעובר מתפתח בקרן שבצד של השחלה שבייצה. <b>צוואר הרחם</b> הוא שריר עבה עם קפלים, והוא סגור כמעט תמיד: בהיריון הוא סגור בפקק ריר. בייחום הוא נפתח מעט, והמזריע מעביר דרכו את אקדח ההזרעה. אחרי הצוואר נמצאים ה<b>נרתיק</b> וה<b>פות</b>.</p>
+<p>במקום שבו היה הזקיק נוצר <b>הגופיף הצהוב</b>, בלוטה זמנית שמפרישה פרוגסטרון.</p></div>
  
 </section>
 <section data-id="n_fem" class="slide" data-title="איברי הנקבה ותפקידם">
@@ -319,6 +448,56 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <tr><td>נרתיק ופות</td><td>תעלה לפתח החיצוני</td><td>קליטת הזרמה בהרבעה טבעית · תעלת ההמלטה</td></tr>
   </table>
   <div class="wow" style="margin-top:18px;font-size:32px">🐑 <b>בכבשה:</b> אותם איברים, אבל צוואר הרחם צר ומפותל מאוד. לכן קשה להעביר דרכו אקדח הזרעה.</div>
+ </div>
+ <div class="expl"><p>כל איבר במערכת הרבייה של הפרה קשור לשלב אחר. בשחלה נוצרות הביציות והורמוני המין: הזקיק מפריש אסטרוגן, והגופיף הצהוב מפריש פרוגסטרון. בחצוצרה מתרחשת ההפריה, והעובר עובר בה לרחם בעזרת ריסים ותנועות של השריר.</p>
+<p>ברחם העובר נצמד לדופן ומתפתחת השליה. דופן הרחם היא שריר, ובהמלטה התכווצויות השריר דוחפות את העגל החוצה. צוואר הרחם מפריד בין הרחם לסביבה החיצונית, ולכן הוא מגן על העובר מחיידקים.</p>
+<p>העטין <b>אינו</b> חלק ממערכת הרבייה, למרות שההורמונים של הרבייה משפיעים עליו. זו מלכודת נפוצה בבגרות.</p></div>
+ 
+</section>
+
+<section data-id="m_lab_f" class="slide" data-title="✏️ סמנו: מערכת הרבייה של הפרה">
+ <div class="bar">✏️ תרגול: מה שם החלק?</div>
+ <div class="body">
+  <div class="row" style="gap:20px">
+   <div style="flex:1.05"><svg viewBox="0 0 900 780" style="width:100%;height:770px" font-family="Assistant" font-weight="700">
+     <defs><marker id="dt2" markerWidth="8" markerHeight="8" refX="4" refY="4"><circle cx="4" cy="4" r="3.4" fill="#3a2e24"/></marker></defs>
+     <!-- קרני הרחם -->
+     <path d="M450 430 C 380 400 300 380 250 300 C 215 240 250 175 315 190 C 360 200 360 260 330 275" fill="none" stroke="#e7a0a6" stroke-width="58" stroke-linecap="round"/>
+     <path d="M450 430 C 520 400 600 380 650 300 C 685 240 650 175 585 190 C 540 200 540 260 570 275" fill="none" stroke="#e7a0a6" stroke-width="58" stroke-linecap="round"/>
+     <!-- חצוצרות -->
+     <path d="M318 268 C 290 300 220 300 180 250 C 150 210 160 160 200 140" fill="none" stroke="#c9707a" stroke-width="10"/>
+     <path d="M582 268 C 610 300 680 300 720 250 C 750 210 740 160 700 140" fill="none" stroke="#c9707a" stroke-width="10"/>
+     <!-- משפך -->
+     <path d="M185 140 Q 200 100 240 110" fill="none" stroke="#c9707a" stroke-width="8"/><path d="M715 140 Q 700 100 660 110" fill="none" stroke="#c9707a" stroke-width="8"/>
+     <!-- שחלות -->
+     <ellipse cx="215" cy="125" rx="40" ry="28" fill="#f2c94c" stroke="#b8902a" stroke-width="4"/><circle cx="228" cy="117" r="11" fill="#fff6cc" stroke="#b8902a" stroke-width="3"/>
+     <ellipse cx="685" cy="125" rx="40" ry="28" fill="#f2c94c" stroke="#b8902a" stroke-width="4"/><circle cx="670" cy="130" r="13" fill="#e08a2c"/>
+     <!-- גוף הרחם, צוואר, נרתיק -->
+     <rect x="405" y="415" width="90" height="95" rx="30" fill="#e7a0a6"/>
+     <rect x="418" y="505" width="64" height="95" rx="16" fill="#d88a92"/>
+     <g stroke="#a65a63" stroke-width="5"><line x1="420" y1="530" x2="480" y2="530"/><line x1="420" y1="552" x2="480" y2="552"/><line x1="420" y1="574" x2="480" y2="574"/></g>
+     <rect x="412" y="595" width="76" height="120" rx="22" fill="#f0c3c3"/>
+     <path d="M418 712 Q 450 760 482 712" fill="#e7a0a6"/>
+     <!-- תוויות -->
+     <g font-size="34" fill="#3a2e24">
+      <circle cx="120" cy="49" r="27" fill="#3a2e24"/><text x="120" y="60" text-anchor="middle" fill="#fff">1</text><line x1="150" y1="70" x2="195" y2="105" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+      <circle cx="800" cy="59" r="27" fill="#3a2e24"/><text x="800" y="70" text-anchor="middle" fill="#fff">2</text><line x1="760" y1="80" x2="680" y2="125" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+      <circle cx="80" cy="219" r="27" fill="#3a2e24"/><text x="80" y="230" text-anchor="middle" fill="#fff">4</text><line x1="115" y1="240" x2="165" y2="245" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+      <circle cx="330" cy="69" r="27" fill="#3a2e24"/><text x="330" y="80" text-anchor="middle" fill="#fff">3</text><line x1="300" y1="88" x2="245" y2="110" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+      <circle cx="800" cy="319" r="27" fill="#3a2e24"/><text x="800" y="330" text-anchor="middle" fill="#fff">5</text><line x1="760" y1="320" x2="665" y2="300" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+      <circle cx="640" cy="459" r="27" fill="#3a2e24"/><text x="640" y="470" text-anchor="middle" fill="#fff">6</text><line x1="590" y1="462" x2="498" y2="462" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+      <circle cx="260" cy="549" r="27" fill="#3a2e24"/><text x="260" y="560" text-anchor="middle" fill="#fff">7</text><line x1="335" y1="552" x2="415" y2="552" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+      <circle cx="290" cy="659" r="27" fill="#3a2e24"/><text x="290" y="670" text-anchor="middle" fill="#fff">8</text><line x1="335" y1="662" x2="410" y2="662" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+      <circle cx="610" cy="739" r="27" fill="#3a2e24"/><text x="610" y="750" text-anchor="middle" fill="#fff">9</text><line x1="580" y1="742" x2="485" y2="730" stroke="#3a2e24" stroke-width="3" marker-end="url(#dt2)"/>
+     </g>
+     <text x="450" y="300" font-size="24" fill="#7a6a58" text-anchor="middle">תרשים עקרוני, מבט מלמעלה</text>
+    </svg></div>
+   <div class="col" style="flex:1;gap:14px">
+    <div class="card" style="--c:var(--org)"><p style="font-size:32px">כתבו במחברת את השם של כל חלק, מ־1 עד 9, ותפקיד אחד שלו.</p></div>
+    <button class="reveal">👀 תשובה</button>
+    <div class="ans"><b>1</b> שחלה · <b>2</b> גופיף צהוב · <b>3</b> משפך · <b>4</b> חצוצרה · <b>5</b> קרן הרחם · <b>6</b> גוף הרחם · <b>7</b> צוואר הרחם · <b>8</b> נרתיק · <b>9</b> פות<br><br>🎯 <b>שאלת המשך:</b> חסימה בשתי החצוצרות גורמת לעקרות. הסבירו למה.</div>
+   </div>
+  </div>
  </div>
  
 </section>
@@ -342,6 +521,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילום: Homoatrox, ויקישיתוף, CC BY-SA 3.0</div>
+ <div class="expl"><p>בפר תאי הזרע נוצרים ב<b>אשכים</b>, בתוך צינוריות זרע ארוכות ודקות. בין הצינוריות יש תאי ביניים, והם מפרישים את ההורמון טסטוסטרון. האשכים נמצאים ב<b>שק האשכים</b>, מחוץ לחלל הבטן.</p>
+<p>מהאשך תאי הזרע עוברים ל<b>יותרת האשך</b>, צינור מפותל וארוך. שם הם מבשילים ונאגרים. בזמן השפיכה הם עוברים ב<b>צינור מוביל הזרע</b> אל השופכה. בדרך מצטרף אליהם נוזל מה<b>בלוטות הנלוות</b>, ונוצרת הזרמה. הזרמה יוצאת דרך השופכה והפין.</p>
+<p>פר בוגר נראה שונה מפרה: צוואר עבה, מסת שריר גדולה והתנהגות תוקפנית. אלה סימני מין משניים, והם מתפתחים בהשפעת טסטוסטרון.</p></div>
  
 </section>
 <section data-id="n_male" class="slide" data-title="איברי הזכר ותפקידם">
@@ -356,6 +538,93 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <tr><td>בלוטות נלוות</td><td>שלפוחית הזרע, ערמונית, בלוטות קאופר</td><td>הפרשת נוזל עם סוכר (פרוקטוז) ומלחים · תאי זרע + נוזל = <b class="k">זרמה</b></td></tr>
    <tr><td>שופכה ופין</td><td>צינור משותף לשתן ולזרמה</td><td>הוצאת הזרמה · בפר הפין מקופל בצורת S בתוך הגוף</td></tr>
   </table>
+ </div>
+ <div class="expl"><p>הטבלה מסכמת את הדרך של תא הזרע: אשך (יצירה) ← יותרת האשך (הבשלה ואגירה) ← צינור מוביל זרע (הובלה) ← שופכה ופין (יציאה). הבלוטות הנלוות מוסיפות את נוזל הזרע.</p>
+<p>בפר הפין מקופל בצורת האות S בתוך הגוף (כפיפת S). בזקפה שריר מיוחד נרפה, הקיפול נפתח והפין יוצא. בשופכה עוברים גם שתן וגם זרמה, אבל לא באותו זמן.</p></div>
+ 
+</section>
+
+<section data-id="m_testes" class="slide" data-title="למה האשכים מחוץ לגוף">
+ <div class="bar">🌡️ למה האשכים של הפר נמצאים מחוץ לבטן?</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="col" style="flex:1;gap:16px">
+    <div class="card" style="--c:var(--blu)"><h3>👶 ירידת האשכים</h3><p>האשכים מתפתחים בתוך חלל הבטן של העובר. עוד לפני הלידה הם יורדים ("גולשים") לשק האשכים, מחוץ לחלל הבטן.</p></div>
+    <div class="card" style="--c:var(--red)"><h3>🌡️ טמפרטורה</h3><p>יצירת תאי זרע תקינים מתרחשת בטמפרטורה נמוכה ב־<span class="num">2–4°C</span> מחום הגוף. בשק האשכים הטמפרטורה נמוכה יותר, ושם נוצרים תאי זרע תקינים.</p></div>
+    <div class="card" style="--c:var(--org)"><h3>⚠️ כשמשהו משתבש</h3><p><b>אשך טמיר</b> (לא ירד) לא מייצר תאי זרע. <b>עקת חום</b> או חום במחלה פוגעים בזרמה לכמה שבועות.</p></div>
+   </div>
+   <div class="col" style="flex:1;gap:16px">
+    <div class="card" style="--c:var(--grn)"><h3>🧊 איך שק האשכים שומר על קירור?</h3>
+     <ul class="pts sm" style="--c:var(--grn)"><li>שריר מרים את האשכים קרוב לגוף בקור ומוריד אותם בחום</li><li>הרבה בלוטות זיעה ועור דק בשק</li><li>הדם החם שזורם לאשך מתקרר ליד הדם הקר שחוזר ממנו (רשת כלי דם צפופה)</li></ul></div>
+    <div class="card" style="--c:var(--pink)"><h3>💧 מה יש בזרמה?</h3><p><b>זרמה = תאי זרע + נוזל הזרע.</b> הנוזל מופרש מהבלוטות הנלוות (שלפוחית הזרע, ערמונית, בלוטות קאופר) ומכיל מים, סוכר (פרוקטוז, מקור אנרגיה לתאי הזרע), מלחים וחומרים שמנטרלים חומציות בנרתיק.</p></div>
+   </div>
+  </div>
+ </div>
+ <div class="expl"><p>בעובר האשכים מתפתחים בתוך חלל הבטן, ליד הכליות. עוד לפני הלידה הם יורדים לשק האשכים, מחוץ לחלל הבטן. בפר בוגר הטמפרטורה באשכים נמוכה ב־2–4 מעלות מחום הגוף. יצירת תאי זרע תקינים מתרחשת רק בטמפרטורה הנמוכה הזו.</p>
+<p>כמה מנגנונים שומרים על האשכים קרירים: שריר מרים אותם קרוב לגוף בקור ומוריד אותם בחום; בעור השק יש בלוטות זיעה רבות; ורשת צפופה של כלי דם גורמת לדם החם שמגיע לאשך להתקרר ליד הדם הקר שחוזר ממנו.</p>
+<p>כשמשהו משתבש, הפוריות נפגעת. אשך שלא ירד (אשך טמיר) לא מייצר תאי זרע תקינים. חום גבוה במחלה או עקת חום בקיץ פוגעים באיכות הזרמה לכמה שבועות, ולכן בשיאון מקררים את הפרים בקיץ.</p></div>
+ 
+</section>
+
+<section data-id="m_lab_m" class="slide" data-title="✏️ סמנו: מערכת הרבייה של הפר">
+ <div class="bar">✏️ תרגול: מערכת הרבייה של הפר</div>
+ <div class="body">
+  <div class="row" style="gap:20px">
+   <div style="flex:1.2">
+    <svg viewBox="0 0 900 720" style="width:100%;height:740px" font-family="Assistant" font-weight="800">
+     <rect x="0" y="0" width="900" height="720" rx="26" fill="#fffaf0"/>
+     <ellipse cx="745" cy="170" rx="72" ry="56" fill="#f6e27a" stroke="#b8902a" stroke-width="4"/>
+     <path d="M670 195 L 260 195" stroke="#e7a0a6" stroke-width="26" stroke-linecap="round"/>
+     <path d="M640 150 q -18 -40 -50 -22 q -22 -40 -55 -10 q -28 -20 -40 22 q 30 26 70 18 q 40 16 75 -8z" fill="#d7b6e8" stroke="#8d5fa8" stroke-width="4"/>
+     <ellipse cx="560" cy="200" rx="34" ry="24" fill="#c9a2dc" stroke="#8d5fa8" stroke-width="4"/>
+     <circle cx="300" cy="178" r="22" fill="#c9a2dc" stroke="#8d5fa8" stroke-width="4"/>
+     <path d="M262 195 C 175 210 165 300 235 320 C 305 340 300 410 225 420 C 165 430 190 480 270 470 L 850 440" fill="none" stroke="#e7a0a6" stroke-width="26" stroke-linecap="round"/>
+     <ellipse cx="420" cy="590" rx="78" ry="105" fill="#f3d9c9" stroke="#b07f6a" stroke-width="4"/>
+     <ellipse cx="420" cy="595" rx="46" ry="68" fill="#f2c94c" stroke="#b8902a" stroke-width="4"/>
+     <path d="M462 540 C 485 570 485 630 455 665" fill="none" stroke="#e08a2c" stroke-width="14" stroke-linecap="round"/>
+     <path d="M455 665 C 520 640 520 520 500 470 C 480 380 560 300 560 225" fill="none" stroke="#3f7fb5" stroke-width="8"/>
+     <g font-size="30" fill="#fff">
+      <circle cx="320" cy="640" r="26" fill="#3a2e24"/><text x="320" y="650" text-anchor="middle">1</text><line x1="346" y1="630" x2="378" y2="610" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="560" cy="660" r="26" fill="#3a2e24"/><text x="560" y="670" text-anchor="middle">2</text><line x1="534" y1="660" x2="475" y2="645" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="300" cy="530" r="26" fill="#3a2e24"/><text x="300" y="540" text-anchor="middle">3</text><line x1="326" y1="530" x2="350" y2="530" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="640" cy="360" r="26" fill="#3a2e24"/><text x="640" y="370" text-anchor="middle">4</text><line x1="614" y1="360" x2="535" y2="345" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="590" cy="60" r="26" fill="#3a2e24"/><text x="590" y="70" text-anchor="middle">5</text><line x1="590" y1="86" x2="590" y2="118" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="560" cy="275" r="26" fill="#3a2e24"/><text x="560" y="285" text-anchor="middle">6</text><line x1="560" y1="249" x2="560" y2="226" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="300" cy="100" r="26" fill="#3a2e24"/><text x="300" y="110" text-anchor="middle">7</text><line x1="300" y1="126" x2="300" y2="155" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="430" cy="250" r="26" fill="#3a2e24"/><text x="430" y="260" text-anchor="middle">8</text><line x1="430" y1="224" x2="430" y2="203" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="110" cy="330" r="26" fill="#3a2e24"/><text x="110" y="340" text-anchor="middle">9</text><line x1="136" y1="330" x2="185" y2="320" stroke="#3a2e24" stroke-width="3"/>
+      <circle cx="745" cy="70" r="26" fill="#3a2e24"/><text x="745" y="80" text-anchor="middle">10</text><line x1="745" y1="96" x2="745" y2="114" stroke="#3a2e24" stroke-width="3"/>
+     </g>
+     <text x="680" y="700" font-size="24" fill="#7a6a58" text-anchor="middle">תרשים עקרוני, מבט מהצד (הראש מימין)</text>
+    </svg>
+   </div>
+   <div class="col" style="flex:.8;gap:14px">
+    <div class="card" style="--c:var(--org)"><p style="font-size:31px">כתבו את שם החלק בכל מספר. רמז: שלוש בלוטות נלוות.</p></div>
+    <button class="reveal">👀 תשובה</button>
+    <div class="ans" style="font-size:28px"><b>1</b> אשך · <b>2</b> יותרת האשך · <b>3</b> שק האשכים · <b>4</b> צינור מוביל זרע · <b>5</b> שלפוחית הזרע · <b>6</b> ערמונית · <b>7</b> בלוטת קאופר · <b>8</b> שופכה · <b>9</b> פין, כפיפת S · <b>10</b> שלפוחית השתן (לא חלק ממערכת הרבייה)</div>
+   </div>
+  </div>
+ </div>
+ 
+</section>
+
+<section data-id="m_mf_tbl" class="slide" data-title="✏️ השוואה: זכר ונקבה">
+ <div class="bar">⚖️ תרגול: מערכת הזכר מול מערכת הנקבה</div>
+ <div class="body" style="top:185px">
+  <p style="font-size:32px;margin-bottom:12px">העתיקו את הטבלה למחברת ומלאו. אחר כך בדקו 👇</p>
+  <button class="reveal">👀 הטבלה המלאה</button>
+  <div class="ans" style="padding:10px 14px;position:absolute;top:120px;left:0;right:0;margin:0">
+   <table class="tb" style="font-size:27px">
+    <tr><th style="width:26%">קריטריון</th><th>🐂 זכר</th><th>🐄 נקבה</th></tr>
+    <tr><td>בלוטות המין</td><td>שני אשכים</td><td>שתי שחלות</td></tr>
+    <tr><td>מה הן מייצרות</td><td>תאי זרע + טסטוסטרון</td><td>ביציות + אסטרוגן ופרוגסטרון</td></tr>
+    <tr><td>צינורות שמובילים את תאי הרבייה</td><td>יותרת האשך וצינור מוביל זרע</td><td>חצוצרות (מהשחלה לרחם)</td></tr>
+    <tr><td>יציאה מהגוף</td><td>שופכה ופין (משותפת לשתן)</td><td>צוואר הרחם, נרתיק ופות</td></tr>
+    <tr><td>הורמונים מההיפופיזה</td><td>FSH, LH</td><td>FSH, LH</td></tr>
+    <tr><td>מקום להתפתחות עובר</td><td>אין</td><td>רחם</td></tr>
+   </table>
+  </div>
+  <table class="tb" style="font-size:28px;margin-top:14px"><tr><th style="width:26%">קריטריון</th><th>🐂 זכר</th><th>🐄 נקבה</th></tr><tr><td>בלוטות המין</td><td></td><td></td></tr><tr><td>מה הן מייצרות</td><td></td><td></td></tr><tr><td>צינורות שמובילים את תאי הרבייה</td><td></td><td></td></tr><tr><td>יציאה מהגוף</td><td></td><td></td></tr><tr><td>הורמונים מההיפופיזה</td><td></td><td></td></tr><tr><td>מקום להתפתחות עובר</td><td></td><td></td></tr></table>
  </div>
  
 </section>
@@ -392,6 +661,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
   <p class="mid" style="margin-top:18px">❓ למה לא מזריעים בייחום הראשון? עגלה קטנה מדי עלולה להתקשות בהמלטה, וגדילתה נפגעת.</p>
  </div>
+ <div class="expl"><p><b>סימני מין ראשוניים</b> הם איברי הרבייה עצמם: שחלות ורחם בנקבה, אשכים ופין בזכר. הם קיימים כבר בלידה, ולפיהם יודעים מיד אם נולדה עגלה או עגל.</p>
+<p><b>סימני מין משניים</b> מתפתחים רק בגיל ההתבגרות המינית, בהשפעת הורמוני המין: טסטוסטרון בזכר ואסטרוגן בנקבה. בפר: צוואר עבה ושרירי, גוף גדול, התנהגות תוקפנית וטריטוריאלית. בפרה: התפתחות העטין, אגן רחב ומחזור ייחום. הם מבדילים בין זכר לנקבה <b>בבגרות</b>, לא בלידה.</p>
+<p><b>בגרות מינית</b> היא הגיל שבו בעל החיים יכול להתרבות: בנקבה מתחילים ייחום וביוץ, ובזכר מתחילה יצירת תאי זרע.</p></div>
  
 </section>
 <section data-id="n_mat" class="slide" data-title="מה משפיע על הבגרות המינית">
@@ -410,6 +682,31 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    </div>
   </div>
  </div>
+ <div class="expl"><p>הבגרות המינית נקבעת בעיקר בהורמונים, אבל היא מושפעת מגורמים נוספים. בעגלות <b>המשקל</b> חשוב יותר מהגיל: עגלה שהוזנה היטב מגיעה לבגרות מוקדם יותר. אורך היום משפיע בעיקר על כבשים ועיזים, וגם הגזע משפיע.</p>
+<p>לבגרות יש השלכות על הממשק ברפת: מפרידים עגלים מעגלות לפני הבגרות ומוציאים זכרים צעירים מהעדר, וכך אין הרבעות לא מבוקרות ואין הרבעת קרובים. מזינים כל קבוצת גיל לפי הצורך שלה. מזריעים עגלה רק כשהיא מגיעה למשקל מתאים: עגלה קטנה מדי מתקשה בהמלטה והגדילה שלה נפגעת.</p></div>
+ 
+</section>
+
+<section data-id="m_ages" class="slide" data-title="גיל הבגרות המינית">
+ <div class="bar">📅 מתי מגיעים לבגרות מינית, ומה קורה בגוף?</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="card" style="flex:.9;--c:var(--grn)"><h3>📅 גיל הבגרות המינית</h3>
+    <table class="tb" style="font-size:30px"><tr><th>מין</th><th>גיל</th></tr>
+     <tr><td>🐄 בקר</td><td>8–24 חודשים<br><small>עגלת הולשטיין: כ־10–12</small></td></tr>
+     <tr><td>🐑 כבשים</td><td>6–24 חודשים</td></tr>
+     <tr><td>🐐 עיזים</td><td>6–12 חודשים</td></tr>
+     <tr><td>🧍 אדם (להשוואה)</td><td>12–15 שנים</td></tr></table></div>
+   <div class="col" style="flex:1.1;gap:16px">
+    <div class="card" style="--c:var(--blu)"><h3>🧠 מה משתנה בגיל ההתבגרות?</h3><p>ההיפותלמוס מתחיל להפריש <b>GnRH</b> בפעימות תכופות. ההיפופיזה מפרישה יותר FSH ו־LH, והאשכים או השחלות מתחילים לפעול: נוצרים תאי רבייה והורמוני מין, ומופיעים סימני מין משניים.</p></div>
+    <div class="card" style="--c:var(--pink)"><h3>🥚 העגלה כבר נולדה עם ביציות</h3><p>בשחלות של עגלה בת יום יש מאות אלפי ביציות לא בשלות. עד הבגרות הן לא מבשילות, הרחם לא מוכן לעובר ואין מחזור ייחום.</p></div>
+    <div class="wow" style="font-size:30px">💡 הבגרות נקבעת בעיקר בהורמונים, ומושפעת מהתזונה ומאורך היום</div>
+   </div>
+  </div>
+ </div>
+ <div class="expl"><p>לכל מין יש גיל בגרות אופייני. מינים שחיים זמן רב מתחילים להתרבות מאוחר יותר. בקר מגיע לבגרות בגיל 8–24 חודשים (עגלת הולשטיין בכ־10–12 חודשים), כבשים ב־6–24 חודשים ועיזים ב־6–12 חודשים.</p>
+<p>לפני הבגרות מערכת הרבייה קיימת אבל לא פעילה. בגיל ההתבגרות ההיפותלמוס מתחיל להפריש GnRH בפעימות תכופות. בעקבות זאת ההיפופיזה מפרישה יותר FSH ו־LH, והאשכים או השחלות מתחילים לייצר תאי רבייה והורמוני מין.</p>
+<p>עגלה נולדת עם מאות אלפי ביציות לא בשלות בשחלות. עד הבגרות הן לא מבשילות, ואין מחזור ייחום. מהבגרות, בכל מחזור מבשילה ויוצאת בדרך כלל ביצית אחת.</p></div>
  
 </section>
 <section data-id="k9" class="slide" data-title="🎯 שאלה: סימני מין משניים">
@@ -427,6 +724,28 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="why">✔ <b>א</b> אינו נכון: מייד עם הלידה מבדילים לפי סימני המין <b>הראשוניים</b> (איברי הרבייה). המשניים מתפתחים רק בבגרות המינית.</div>
   </div>
  </div>
+ 
+</section>
+
+<section data-id="m_hdef" class="slide" data-title="מהו הורמון?">
+ <div class="bar">📨 מהו הורמון? שליח כימי בדם</div>
+ <div class="body">
+  <div class="flow" style="margin-bottom:24px;--c:var(--org)">
+   <div class="st">🏭 <b>בלוטה</b> מפרישה הורמון</div><div class="ar">⬅</div>
+   <div class="st">🩸 ההורמון עובר <b>בדם</b> לכל הגוף, בכמות זעירה</div><div class="ar">⬅</div>
+   <div class="st">🔑 רק תאים שיש להם <b>קולטן</b> להורמון מגיבים</div><div class="ar">⬅</div>
+   <div class="st" style="background:#fbe6cf">🎯 <b>תאי המטרה</b> משנים את פעילותם</div>
+  </div>
+  <div class="row" style="gap:24px">
+   <div class="card" style="flex:1;--c:var(--grn)"><h3>🔑 מנעול ומפתח</h3><p>ההורמון מגיע לכל התאים, אבל רוב התאים "אדישים" אליו. רק בתאי המטרה יש חלבון קולטן שההורמון נקשר אליו, וכך מתחילים בתא תהליכים חדשים.</p></div>
+   <div class="card" style="flex:1;--c:var(--blu)"><h3>🧪 שני סוגים</h3><p><b>סטרואידים</b> (בנויים מכולסטרול): אסטרוגן, פרוגסטרון, טסטוסטרון.<br><b>חלבונים</b> (מחומצות אמינו): GnRH, FSH, LH, אינסולין.</p></div>
+   <div class="card" style="flex:1;--c:var(--pink)"><h3>🔁 בקרה</h3><p>הבלוטה "מקבלת דיווח" על רמת ההורמון בדם, ומגבירה או מעכבת את ההפרשה: <b>מנגנון משוב</b>.</p></div>
+  </div>
+  <div class="wow" style="margin-top:20px;font-size:31px">🎯 לבגרות: הורמון מופרש מבלוטה, עובר בדם בכמות זעירה, ופועל על איבר מטרה</div>
+ </div>
+ <div class="expl"><p><b>הורמון</b> הוא חומר כימי שמופרש מבלוטה או מתאים מיוחדים, עובר בדם בכמות זעירה ומשפיע על איברים אחרים בגוף. ההורמון מגיע בדם לכל התאים, אבל רק תאים שיש להם <b>קולטן</b> מתאים מגיבים אליו. התאים האלה נקראים תאי מטרה, והאיבר שלהם נקרא איבר מטרה.</p>
+<p>כשההורמון נקשר לקולטן, בתא מתחילים תהליכים: התא מייצר חומרים חדשים, מתחלק או מפריש. כך הורמון אחד יכול לגרום לשינויים גדולים, למשל לביוץ או להתעבות רירית הרחם.</p>
+<p>הפרשת ההורמונים מבוקרת בדרך כלל במנגנוני משוב: הבלוטה מגיבה לרמת ההורמון בדם, ומגבירה או מפחיתה את ההפרשה.</p></div>
  
 </section>
 <section data-id="k10" class="slide" data-title="הציר ההורמונלי">
@@ -464,6 +783,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    </div>
   </div>
  </div>
+ <div class="expl"><p>את הרבייה מנהל "ציר" של שלוש בלוטות. ה<b>היפותלמוס</b>, אזור במוח, מקבל מידע מהגוף ומהסביבה (אורך היום, תזונה, מצב גופני) ומפריש GnRH. ה־GnRH עובר להיפופיזה, בלוטה קטנה בבסיס המוח, וגורם לה להפריש FSH ו־LH.</p>
+<p>FSH ו־LH נקראים יחד <b>גונדוטרופינים</b>, כי איברי המטרה שלהם הם בלוטות המין (גונדות): האשכים בזכר והשחלות בנקבה. בעקבותיהם בלוטות המין מייצרות תאי רבייה ומפרישות הורמוני מין: טסטוסטרון בזכר, אסטרוגן ופרוגסטרון בנקבה.</p>
+<p>הורמוני המין חוזרים בדם למוח ומשפיעים על ההפרשה של GnRH, FSH ו־LH. כך נסגר מעגל הבקרה.</p></div>
  
 </section>
 <section data-id="n_ax2" class="slide" data-title="הציר בזכר ובנקבה">
@@ -478,6 +800,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
     <p style="margin-top:12px"><b class="p">הפרשה מחזורית</b>: עולה ויורדת כל 21 יום</p></div>
   </div>
  </div>
+ <div class="expl"><p>בזכר ובנקבה המוח מפריש <b>אותם הורמונים</b>: GnRH, FSH ו־LH. ההבדל הוא באיבר המטרה ובהורמון שהוא מפריש. באשך FSH משתתף ביצירת תאי זרע ו־LH גורם להפרשת טסטוסטרון. בשחלה FSH גורם לגדילת זקיקים ו־LH גורם לביוץ.</p>
+<p>הבדל נוסף הוא בקצב: בזכר ההפרשה כמעט קבועה, ולכן פר יכול להרביע בכל יום. בנקבה ההפרשה מחזורית, ולכן יש מחזור ייחום, והנקבה מקבלת את הזכר רק בייחום.</p></div>
  
 </section>
 <section data-id="n_h_gnrh" class="slide" data-title="הורמון: GnRH">
@@ -490,6 +814,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="wow" style="flex:1;font-size:34px">💡 הוא "המתג הראשי": בלי GnRH אין FSH ו־LH, ואין רבייה</div>
   </div>
  </div>
+ <div class="expl"><p><b>GnRH</b> פירושו "הורמון משחרר גונדוטרופינים". הוא מופרש מההיפותלמוס, ואיבר המטרה שלו הוא ההיפופיזה. בעקבותיו ההיפופיזה מפרישה FSH ו־LH.</p>
+<p>ההיפותלמוס מפריש GnRH בפעימות. לפני הבגרות הפעימות נדירות, ובגיל ההתבגרות הן נעשות תכופות. בנקבה קצב הפעימות משתנה לאורך המחזור: כשהפרוגסטרון גבוה הפעימות איטיות, וכשהאסטרוגן גבוה לפני הייחום הן מהירות מאוד.</p>
+<p>ברפת משתמשים ב־GnRH מלאכותי בתוכניות סנכרון: זריקה של GnRH גורמת להפרשת LH, ובעקבותיו לביוץ של זקיק גדול.</p></div>
  
 </section>
 <section data-id="n_h_fsh" class="slide" data-title="הורמון: FSH">
@@ -502,6 +829,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="wow" style="flex:1;font-size:34px">💡 שם קל לזכירה: Follicle = זקיק. FSH = ההורמון שמגדל את הזקיק</div>
   </div>
  </div>
+ <div class="expl"><p><b>FSH</b> פירושו "הורמון מעורר זקיק". הוא מופרש מההיפופיזה. בנקבה איבר המטרה הוא השחלה: FSH גורם לזקיקים לגדול ולביציות שבתוכם להבשיל. הזקיקים הגדלים מפרישים אסטרוגן.</p>
+<p>בזכר איבר המטרה הוא האשך: FSH משתתף ביצירת תאי זרע בצינוריות הזרע, יחד עם הטסטוסטרון.</p>
+<p>בהשתלת עוברים נותנים לפרה התורמת כמות גדולה של FSH. בעקבות זאת מתפתחים זקיקים רבים, והפרה מבייצת כמה ביציות בבת אחת (ביוץ־על).</p></div>
  
 </section>
 <section data-id="n_h_lh" class="slide" data-title="הורמון: LH">
@@ -514,6 +844,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="wow" style="flex:1;font-size:34px">💡 LH הוא "ההדק" של הביוץ: בלי שיא LH אין ביוץ</div>
   </div>
  </div>
+ <div class="expl"><p><b>LH</b> מופרש מההיפופיזה. בנקבה, לפני הביוץ, רמת האסטרוגן הגבוהה גורמת להיפופיזה להפריש כמות גדולה מאוד של LH בבת אחת. זה <b>שיא ה־LH</b>. בעקבות השיא, הזקיק הבשל נקרע והביצית יוצאת: ביוץ.</p>
+<p>אחרי הביוץ LH גורם לתאי הזקיק שנשארו בשחלה להפוך לגופיף צהוב, והגופיף הצהוב מפריש פרוגסטרון. השם LH פירושו "הורמון מצהיב".</p>
+<p>בזכר LH פועל על תאי הביניים באשך, ובעקבותיו הם מפרישים טסטוסטרון. בלי LH אין ביוץ בנקבה, ואין טסטוסטרון בזכר.</p></div>
  
 </section>
 <section data-id="n_h_est" class="slide" data-title="הורמון: אסטרוגן">
@@ -526,6 +859,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="wow" style="flex:1;font-size:34px">💡 אסטרוגן = "אני מיוחמת"</div>
   </div>
  </div>
+ <div class="expl"><p><b>אסטרוגן</b> מופרש מהזקיק המתפתח בשחלה. ככל שהזקיק גדל, רמת האסטרוגן עולה, והיא בשיאה בייחום. האסטרוגן גורם ל<b>סימני הייחום</b>: הפרה אינה שקטה, גועה, עולה על פרות אחרות ועומדת כשפרות עולות עליה. מהנרתיק יוצא ריר שקוף.</p>
+<p>האסטרוגן גורם גם לצוואר הרחם להיפתח מעט ולהפריש ריר דליל, ותאי זרע עוברים דרכו בקלות. הוא מגביר את התכווצויות הרחם, והן מקדמות את תאי הזרע לחצוצרה. רמה גבוהה של אסטרוגן גורמת לשיא LH (משוב חיובי) ולכן לביוץ.</p>
+<p>אסטרוגן משפיע גם על התפתחות העטין ועל סימני המין המשניים של הנקבה.</p></div>
  
 </section>
 <section data-id="n_h_prog" class="slide" data-title="הורמון: פרוגסטרון">
@@ -538,6 +874,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="wow" style="flex:1;font-size:34px">💡 פרוגסטרון = "פרו־היריון". רמה גבוהה = אין ייחום</div>
   </div>
  </div>
+ <div class="expl"><p><b>פרוגסטרון</b> מופרש מהגופיף הצהוב, ובהמשך ההיריון גם מהשליה. הוא נקרא "הורמון ההיריון". הוא גורם לרירית הרחם להתעבות ולהפריש חומרים מזינים, ושם העובר הצעיר ניזון לפני שנוצרת השליה. הוא מרגיע את שריר הרחם, וצוואר הרחם נשאר סגור.</p>
+<p>פרוגסטרון מעכב את הפרשת GnRH ו־LH (משוב שלילי). לכן כל עוד הוא גבוה אין ביוץ ואין ייחום. אם הפרה בהיריון, הפרוגסטרון נשאר גבוה כל ההיריון.</p>
+<p>אם אין היריון, ביום 16–18 הרחם מפריש PGF2α, הגופיף הצהוב מתנוון, הפרוגסטרון יורד, ומתחיל ייחום חדש. לכן בודקים היריון לפי רמת הפרוגסטרון 21–24 יום אחרי ההזרעה.</p></div>
  
 </section>
 <section data-id="n_h_test" class="slide" data-title="הורמון: טסטוסטרון">
@@ -550,6 +889,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="wow" style="flex:1;font-size:34px">💡 בזכר ההפרשה קבועה כל השנה, אין "מחזור"</div>
   </div>
  </div>
+ <div class="expl"><p><b>טסטוסטרון</b> הוא הורמון המין הזכרי. הוא מופרש מתאי הביניים באשך בהשפעת LH. יחד עם FSH הוא גורם ליצירת תאי זרע.</p>
+<p>הטסטוסטרון אחראי להתפתחות מערכת הרבייה הזכרית ולהופעת סימני המין המשניים: צוואר עבה, מסת שריר גדולה, גוף גדול, והתנהגות מינית ותוקפנית. לכן מסרסים עגלים לפיטום: בלי אשכים אין טסטוסטרון, והם רגועים יותר.</p>
+<p>כשרמת הטסטוסטרון גבוהה, היא מעכבת את הפרשת GnRH ו־LH (משוב שלילי), ורמת הטסטוסטרון יורדת שוב.</p></div>
  
 </section>
 <section data-id="n_h_more" class="slide" data-title="הורמונים: פרוסטגלנדין, אוקסיטוצין, פרולקטין">
@@ -565,6 +907,55 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
   <div class="wow" style="margin-top:22px;font-size:32px">🔁 <b>בהיריון:</b> העובר מפריש ביום 15–17 חומר שמעכב את הפרשת הפרוסטגלנדין מהרחם, ולכן הגופיף הצהוב נשמר וממשיך להפריש פרוגסטרון.</div>
  </div>
+ <div class="expl"><p><b>פרוסטגלנדין (PGF2α)</b> מופרש מהרחם. אם אין היריון, ביום 16–18 של המחזור הוא גורם להתנוונות הגופיף הצהוב, ובעקבות זאת מתחיל ייחום חדש. בהמלטה הוא גורם להתכווצויות הרחם. ברפת משתמשים בו לסנכרון ייחום.</p>
+<p><b>אוקסיטוצין</b> מופרש מההיפופיזה. הוא גורם להתכווצות שריר הרחם בהמלטה, להתכווצות סביב נאדיות החלב בעטין (הורדת חלב), ולהתכווצויות שמקדמות את תאי הזרע.</p>
+<p><b>פרולקטין</b> מופרש מההיפופיזה, ובהשפעתו העטין מייצר חלב. רמתו עולה לקראת ההמלטה ובזמן החליבה.</p></div>
+ 
+</section>
+
+<section data-id="m_feedback" class="slide" data-title="משוב חיובי ומשוב שלילי">
+ <div class="bar">🔁 איך הגוף שולט בכמות ההורמונים? משוב</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="card" style="flex:1;--c:var(--blu)"><h3>➖ משוב שלילי: "יש מספיק, תאטו"</h3>
+    <div class="flow v" style="--c:var(--blu);margin-top:8px">
+     <div class="st">רמת טסטוסטרון בדם עולה</div>
+     <div class="st">הטסטוסטרון מעכב הפרשת GnRH מההיפותלמוס, ו־LH ו־FSH מההיפופיזה</div>
+     <div class="st">האשכים מפרישים פחות טסטוסטרון ← הרמה יורדת</div>
+    </div>
+    <p style="font-size:28px;margin-top:10px">🐄 גם <b>פרוגסטרון</b> מהגופיף הצהוב פועל במשוב שלילי: כל עוד הוא גבוה, אין שיא LH, אין ביוץ ואין ייחום. כך זה כל ההיריון.</p></div>
+   <div class="card" style="flex:1;--c:var(--pink)"><h3>➕ משוב חיובי: "עוד ועוד, עד הפיצוץ"</h3>
+    <div class="flow v" style="--c:var(--pink);margin-top:8px">
+     <div class="st">זקיק גדול מפריש הרבה אסטרוגן</div>
+     <div class="st">רמת אסטרוגן גבוהה גורמת להיפופיזה להפריש הרבה LH בבת אחת (<b>שיא LH</b>)</div>
+     <div class="st">שיא LH ← הזקיק נקרע ← <b>ביוץ</b></div>
+    </div>
+    <p style="font-size:28px;margin-top:10px">💡 בזכר ההפרשה כמעט קבועה. בנקבה ההפרשה <b>מחזורית</b>, ולכן יש מחזור ייחום.</p></div>
+  </div>
+  <div class="wow" style="margin-top:20px;font-size:31px">🌡️ כמו תרמוסטט במזגן: כשמגיעים לטמפרטורה הרצויה, המזגן מפסיק לעבוד. זה משוב שלילי.</div>
+ </div>
+ <div class="expl"><p>במשוב <b>שלילי</b>, התוצר של התהליך מעכב את התהליך עצמו. כשרמת הטסטוסטרון בדם עולה, הוא מעכב את הפרשת GnRH מההיפותלמוס ואת הפרשת LH ו־FSH מההיפופיזה. בעקבות זאת האשכים מפרישים פחות טסטוסטרון, והרמה יורדת. כשהרמה נמוכה העיכוב נעלם, וההפרשה עולה שוב. כך הרמה נשארת יציבה.</p>
+<p>גם הפרוגסטרון פועל במשוב שלילי: כל עוד הגופיף הצהוב פעיל, אין שיא LH ואין ביוץ. כשהגופיף הצהוב מתנוון, העיכוב נעלם, וזקיק חדש מתפתח.</p>
+<p>במשוב <b>חיובי</b> התוצר מגביר את התהליך. זקיק גדול מפריש הרבה אסטרוגן. כשהאסטרוגן עובר רמה מסוימת, ההיפופיזה מפרישה הרבה LH בבת אחת, וזה גורם לביוץ. אחרי הביוץ הזקיק כבר לא קיים, והאסטרוגן יורד.</p></div>
+ 
+</section>
+
+<section data-id="m_hctrl" class="slide" data-title="מה מעורר ומה מעכב">
+ <div class="bar">🧮 טבלת סיכום: מי מעורר ומי מעכב?</div>
+ <div class="body" style="top:180px">
+  <table class="tb" style="font-size:28px">
+   <tr><th style="width:17%"></th><th>FSH</th><th>LH</th><th>אסטרוגן</th><th>פרוגסטרון</th></tr>
+   <tr><td><b>נוצר ב...</b></td><td>היפופיזה</td><td>היפופיזה</td><td>זקיק מתפתח בשחלה</td><td>גופיף צהוב בשחלה</td></tr>
+   <tr><td><b>מה מעורר את ההפרשה</b></td><td>GnRH</td><td>GnRH + רמה גבוהה של אסטרוגן (משוב חיובי)</td><td>FSH ו־LH</td><td>LH (היווצרות הגופיף הצהוב)</td></tr>
+   <tr><td><b>מה מעכב את ההפרשה</b></td><td>פרוגסטרון גבוה</td><td>פרוגסטרון גבוה</td><td>ירידת FSH ו־LH</td><td>PGF2α מהרחם: הגופיף הצהוב מתנוון</td></tr>
+   <tr><td><b>תאי המטרה</b></td><td>זקיקים</td><td>זקיק בשל, גופיף צהוב</td><td>מוח, רחם, צוואר הרחם, עטין</td><td>רחם, היפותלמוס, עטין</td></tr>
+   <tr><td><b>התוצאה</b></td><td>גדילת זקיק</td><td>ביוץ, גופיף צהוב</td><td>סימני ייחום</td><td>שמירה על היריון, אין ייחום</td></tr>
+  </table>
+  <button class="reveal" style="margin-top:16px">🤔 מה יקרה לפרה אם LH לא יגיע לשיא בזמן הייחום?</button>
+  <div class="ans">הזקיק הבשל לא ייקרע ולא יהיה ביוץ. לא ייווצר גופיף צהוב, ולכן הזקיק עלול להמשיך לגדול ולהפוך לציסטה בשחלה. הזרעה בייחום כזה לא תגרום להיריון.</div>
+ </div>
+ <div class="expl"><p>הטבלה מסכמת את ארבעת ההורמונים של מחזור הייחום: מאיפה כל הורמון מופרש, מה מעורר את הפרשתו, מה מעכב אותה ומה הוא גורם. כדאי לקרוא כל עמודה מלמעלה למטה, כמו סיפור של הורמון אחד.</p>
+<p>הרצף במחזור: FSH ← גדילת זקיק ← אסטרוגן עולה ← ייחום + שיא LH ← ביוץ ← גופיף צהוב ← פרוגסטרון גבוה (אין ייחום) ← אם אין היריון: PGF2α ← הגופיף הצהוב מתנוון ← FSH עולה שוב ← מחזור חדש.</p></div>
  
 </section>
 <section data-id="k11" class="slide" data-title="טבלת ההורמונים">
@@ -581,6 +972,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </table>
   <p class="mid" style="margin-top:18px">🧠 טריק לזכירה: <b class="p">אסטרוגן = "אני מיוחמת"</b> · <b class="p">פרוגסטרון = "פרו־היריון"</b></p>
  </div>
+ <div class="expl"><p>הטבלה היא "תעודת זהות" של כל הורמון: איפה הוא נוצר, מה איבר המטרה שלו ומה הוא גורם. בבגרות שואלים כמעט בכל שנה שאלה כזו: "בחרו הורמון, ציינו מאיפה הוא מופרש, מה איבר המטרה שלו והסבירו את השפעתו".</p>
+<p>כדי לזכור: שני הורמונים מהמוח (GnRH מההיפותלמוס, FSH ו־LH מההיפופיזה), ושלושה מבלוטות המין (אסטרוגן מהזקיק, פרוגסטרון מהגופיף הצהוב, טסטוסטרון מהאשך).</p></div>
  
 </section>
 <section data-id="k12" class="slide" data-title="🎯 שאלה: מהו הורמון?">
@@ -659,6 +1052,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">תרשים עקרוני (לא נתוני מדידה), לפי ספרות הפיזיולוגיה של הרבייה בבקר</div>
+ <div class="expl"><p>מחזור הייחום של הפרה נמשך כ־21 יום, מייחום אחד לייחום הבא. רוב הזמן, כ־17 יום, הגופיף הצהוב פעיל והפרוגסטרון גבוה. זה <b>שלב הגופיף הצהוב</b>, ובו אין ייחום.</p>
+<p>אם אין היריון, ביום 16–18 הגופיף הצהוב מתנוון והפרוגסטרון יורד. מתחיל <b>שלב הזקיק</b>: זקיק גדל, האסטרוגן עולה, והפרה מתייחמת. האסטרוגן הגבוה גורם לשיא LH, והביוץ מתרחש כ־24–30 שעות אחרי תחילת הייחום. אחר כך נוצר גופיף צהוב חדש, ומחזור חדש מתחיל.</p>
+<p>בגרף רואים שאסטרוגן ופרוגסטרון "מתחלפים": כשאחד גבוה השני נמוך.</p></div>
  
 </section>
 <section data-id="n_stages" class="slide" data-title="ארבעת שלבי המחזור">
@@ -673,6 +1069,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </table>
   <div class="wow" style="margin-top:20px;font-size:31px">🩸 דם בריר 1–3 ימים אחרי הייחום אינו סימן ייחום. הוא אומר שהייחום <b>כבר עבר</b>, ובעוד כ־18 יום צפוי ייחום חדש.</div>
  </div>
+ <div class="expl"><p>מקובל לחלק את מחזור הייחום לארבעה שלבים. <b>לפני הייחום</b> (ימים 18–20): הגופיף הצהוב התנוון, זקיק גדל והאסטרוגן עולה. <b>ייחום</b> (יום 0, 12–18 שעות): אסטרוגן בשיא, שיא LH, והפרה עומדת לעלייה.</p>
+<p><b>אחרי הייחום</b> (ימים 1–4): מתרחש הביוץ, ומתחיל להיווצר גופיף צהוב. לפעמים רואים מעט דם מהנרתיק, וזה תקין. <b>שלב הגופיף הצהוב</b> (ימים 5–17): פרוגסטרון גבוה, הפרה שקטה. בסוף השלב, אם אין היריון, PGF2α מהרחם מנוון את הגופיף הצהוב.</p></div>
  
 </section>
 <section data-id="k14" class="slide" data-title="🎯 שתי שאלות: היכן נוצרים ההורמונים">
@@ -708,6 +1106,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילום: מתוך מצגת אתר מורי החקלאות, משרד החינוך</div>
+ <div class="expl"><p>הסימן הבטוח לייחום הוא <b>עמידה לעלייה</b>: הפרה נשארת במקום כשפרה אחרת עולה עליה. פרה שאינה מיוחמת בורחת.</p>
+<p>יש עוד סימנים: הפרה עולה על פרות אחרות, אינה שקטה, גועה, הולכת הרבה ואוכלת פחות. מהנרתיק יוצא ריר שקוף ונמתח, והפות נפוחה ואדומה. תנובת החלב יכולה לרדת מעט ביום הייחום. כל הסימנים האלה נגרמים מרמה גבוהה של אסטרוגן.</p>
+<p>הייחום בפרה קצר, 12–18 שעות, והרבה פעמים מתחיל בלילה. לכן קל לפספס אותו. בקיץ החם ובפרות שמייצרות הרבה חלב הסימנים חלשים יותר.</p></div>
  
 </section>
 <section data-id="k16" class="slide" data-title="טכנולוגיה לאיתור ייחום">
@@ -737,6 +1138,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    </div>
   </div>
  </div>
+ <div class="expl"><p>איתור ייחום הוא אחת המשימות החשובות ברפת: כל ייחום שמפספסים מאריך את הזמן עד ההתעברות ב־21 יום, ומוריד את רווחי הרפת.</p>
+<p>הרפתן מסתכל על העדר כמה פעמים ביום. אפשר לסמן את בסיס הזנב בצבע: כשפרות עולות על פרה מיוחמת, הצבע נמחק. היום ברוב הרפתות בארץ לכל פרה יש <b>מד צעדים (פדומטר)</b> על הרגל או חיישן על הצוואר. בייחום מספר הצעדים עולה פי 2–4, והמחשב מתריע לרפתן איזו פרה כנראה מיוחמת.</p></div>
  
 </section>
 <section data-id="k17" class="slide" data-title="🎮 משחק: מתי להזריע?">
@@ -758,6 +1161,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    </div>
   </div>
  </div>
+ <div class="expl"><p>הביוץ מתרחש כ־24–30 שעות אחרי תחילת הייחום. הביצית חיה רק 8–12 שעות, ותאי הזרע צריכים כמה שעות בדרכי המין לפני שהם מסוגלים להפרות. לכן מזריעים באמצע הייחום או בסופו, <b>לפני</b> הביוץ, ולא ברגע שהייחום מתחיל.</p>
+<p>מכאן נגזר כלל בוקר־ערב: פרה שנראתה מיוחמת בבוקר מזריעים אחר הצהריים או בערב. פרה שנראתה מיוחמת בערב מזריעים למחרת בבוקר. הזרעה מוקדמת מדי: תאי הזרע מתים לפני הביוץ. הזרעה מאוחרת מדי: הביצית כבר לא חיה.</p></div>
  
 </section>
 <section data-id="k18" class="slide" data-title="סנכרון ייחום">
@@ -781,6 +1186,30 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    </div>
   </div>
  </div>
+ <div class="expl"><p>בסנכרון ייחום גורמים לקבוצת פרות להתייחם באותו זמן בעזרת הורמונים. יש שתי דרכים עיקריות. בדרך הראשונה מזריקים <b>PGF2α</b>: הוא מנוון את הגופיף הצהוב, הפרוגסטרון יורד, ותוך 2–5 ימים הפרה מתייחמת. זה עובד רק בפרה שיש לה גופיף צהוב פעיל.</p>
+<p>בדרך השנייה מכניסים לנרתיק התקן או ספוג עם <b>פרוגסטרון</b> למשך כשבוע. כל עוד הוא בפנים, הפרוגסטרון מעכב ייחום. כשמוציאים אותו בכל הפרות באותו יום, כולן מתייחמות כמה ימים אחר כך. בכבשים משתמשים בספוגים כאלה.</p>
+<p>יש תוכניות שמשלבות GnRH ו־PGF2α ומאפשרות להזריע בשעה קבועה בלי לחפש סימני ייחום.</p></div>
+ 
+</section>
+
+<section data-id="m_induce" class="slide" data-title="השריית ייחום">
+ <div class="bar">💉 השריית ייחום: איך גורמים לפרה להתייחם?</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="col" style="flex:1;gap:16px">
+    <div class="card" style="--c:var(--grn)"><h3>🧪 באילו הורמונים משתמשים?</h3>
+     <ul class="pts sm" style="--c:var(--grn)"><li><b>FSH</b>: גורם לגדילת זקיקים והבשלת ביציות. הזקיקים מפרישים אסטרוגן ← שיא LH ← ביוץ</li><li><b>GnRH</b>: גורם להיפופיזה להפריש FSH ו־LH</li><li><b>PGF2α</b>: מנוון את הגופיף הצהוב ← ייחום תוך 2–5 ימים</li><li><b>פרוגסטרון</b> (התקן בנרתיק): מעכב ייחום. בהוצאתו ← ייחום</li></ul></div>
+   </div>
+   <div class="col" style="flex:1;gap:16px">
+    <div class="card" style="--c:var(--org)"><h3>✅ מה הרפתן מרוויח?</h3>
+     <ul class="pts sm" style="--c:var(--org)"><li>המזריע מגיע פעם אחת ומזריע קבוצה שלמה</li><li>כל הפרות ההרות באותו שלב: מנת מזון אחידה</li><li>המלטות בעונה נוחה ושיווק מרוכז של העגלים</li><li>הקדמת הבגרות המינית: חלב בגיל צעיר יותר</li><li>התעברות גם בתקופת ההנקה (בפרות מניקות בבקר לבשר)</li></ul></div>
+    <button class="reveal">🤔 איזה הורמון אפשר לתת כדי לגרום לגדילת זקיקים?</button>
+    <div class="ans">FSH. הוא גורם לגדילת זקיקים ולהבשלת ביציות. הזקיקים מפרישים אסטרוגן, האסטרוגן גורם לשיא LH, ו־LH גורם לביוץ. אפשר לתת גם GnRH, שגורם להיפופיזה להפריש FSH.</div>
+   </div>
+  </div>
+ </div>
+ <div class="expl"><p><b>השריית ייחום</b> היא גרימת ייחום וביוץ בעזרת הורמונים בפרה שלא מתייחמת בעצמה, למשל עגלה שעוד לא התחילה במחזור או פרה מניקה. נותנים FSH, וזקיקים גדלים בשחלה. הזקיקים מפרישים אסטרוגן, האסטרוגן גורם לשיא LH, ו־LH גורם לביוץ. אפשר לתת גם GnRH, וההיפופיזה מפרישה בעקבותיו FSH ו־LH.</p>
+<p>כשמשרים ייחום בכל הפרות יחד, הרפתן מרוויח: המזריע מגיע פעם אחת; כל הפרות ההרות באותו שלב ומקבלות אותה מנה; ההמלטות בעונה נוחה, והעגלים משווקים יחד. אפשר גם להקדים את הבגרות המינית ולקבל חלב מוקדם יותר.</p></div>
  
 </section>
 <section data-id="n_why_sync" class="slide" data-title="למה מכוונים את הייחום">
@@ -797,6 +1226,23 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    </div>
   </div>
  </div>
+ <div class="expl"><p>הכוונת מועד הייחום משפרת את הפוריות ואת הכלכלה של הרפת. כשהבגרות המינית מוקדמת, העגלה ממליטה ומתחילה לתת חלב מוקדם יותר. כשמקצרים את הזמן מההמלטה להתעברות, יש יותר המלטות ויותר ימי חליבה בחיי הפרה.</p>
+<p>כשהייחום מתוכנן, אין צורך לחפש סימני ייחום כל הזמן, והמזריע מגיע במועד קבוע. אפשר גם לרכז את ההמלטות בעונה שבה יש מזון זול או שבה מחיר החלב גבוה.</p></div>
+ 
+</section>
+
+<section data-id="m_season" class="slide" data-title="עונת רבייה ואורך היום">
+ <div class="bar">☀️ עונת רבייה: מי מתרבה מתי?</div>
+ <div class="body">
+  <div class="row" style="gap:24px">
+   <div class="card" style="flex:1;--c:var(--grn)"><h3>🐄 בקר</h3><p><b>אין עונת רבייה.</b> פרות מתייחמות כל השנה, כל 21 יום. בקיץ החם הפוריות יורדת בגלל עקת חום, לא בגלל אורך היום.</p></div>
+   <div class="card" style="flex:1;--c:var(--blu)"><h3>🐑🐐 כבשים ועיזים</h3><p>מתרבים בעיקר כש<b>הימים מתקצרים</b> (סתיו). בלילות ארוכים בלוטת האצטרובל מפרישה יותר מלטונין, וההפרשה של GnRH עולה. ההמלטות בחורף ובאביב.</p></div>
+   <div class="card" style="flex:1;--c:var(--org)"><h3>🐔 עופות</h3><p>מטילות כש<b>הימים מתארכים</b> (אביב וקיץ). בלולים מאירים 16–17 שעות ביום, וכך יש הטלה כל השנה. ההשפעה של אורך היום נקראת <b>פוטופריודיזם</b>.</p></div>
+  </div>
+  <div class="wow" style="margin-top:22px;font-size:31px">💡 בטבע, צאצאים שנולדים באביב מוצאים הרבה מזון ומזג אוויר נוח, ולכן שורדים יותר. במשך הדורות נשארו מינים שמתרבים בעונה כזו.</div>
+ </div>
+ <div class="expl"><p>לבקר אין עונת רבייה: הפרות מתייחמות כל השנה, כל 21 יום. בקיץ החם בישראל הפוריות יורדת, אבל זה בגלל עקת חום ולא בגלל אורך היום.</p>
+<p>כבשים ועיזים מתרבים בעיקר בסתיו, כשהימים מתקצרים. בלילות ארוכים בלוטת האצטרובל במוח מפרישה יותר מלטונין, ובעקבות זאת ההיפותלמוס מפריש יותר GnRH, והנקבות מתחילות להתייחם. העופות מגיבים הפוך: הן מטילות כשהימים מתארכים. ההשפעה של אורך היום על תהליכים בגוף נקראת <b>פוטופריודיזם</b>. בלולים מאירים 16–17 שעות ביום, ולכן יש ביצים כל השנה.</p></div>
  
 </section>
 <section data-id="n_fert1" class="slide" data-title="המסע של תאי הזרע">
@@ -810,6 +1256,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="st" style="background:#dbe9f5"><i>5</i> עשרות תאי זרע מגיעים לביצית במשפך. תא זרע חי בדרכי המין כ־24–48 שעות, ביצית רק כ־8–12 שעות.</div>
   </div>
  </div>
+ <div class="expl"><p>בהרבעה טבעית הפר משאיר את הזרמה בנרתיק. בהזרעה מלאכותית המזריע מניח את הזרמה בגוף הרחם, אחרי צוואר הרחם. בשתי הדרכים רק מעט מתאי הזרע מגיעים לביצית.</p>
+<p>רבים יוצאים החוצה או מתים בסביבה החומצית של הנרתיק. בצוואר הרחם הריר בייחום דליל, ותאי זרע עוברים בו, אבל רבים נלכדים בקפלים. ברחם התכווצויות השריר מקדמות את תאי הזרע, ותאי מערכת החיסון של הנקבה משמידים רבים מהם. רק אלפים מגיעים לחצוצרה.</p>
+<p>בחצוצרה חומרים שמופרשים מהדופן משנים את הקרום בראש תא הזרע, ותא הזרע נע מהר יותר. עשרות תאי זרע בלבד מגיעים לביצית.</p></div>
  
 </section>
 <section data-id="n_fert2" class="slide" data-title="החדירה לביצית">
@@ -832,6 +1281,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">איור: מתוך מצגת אתר מורי החקלאות, משרד החינוך</div>
+ <div class="expl"><p>הביצית עטופה בשתי שכבות. השכבה החיצונית היא <b>קורונה רדיאטה</b>, תאים שיצאו עם הביצית מהזקיק. תאי הזרע עוברים ביניהם. השכבה הפנימית היא <b>זונה פלוסידה</b>, מעטפת חלבונית. תאי הזרע נקשרים לקולטנים בזונה פלוסידה, ואנזימים מראש תא הזרע מפרקים אותה.</p>
+<p>תא הזרע הראשון שמגיע לקרום הביצית מתאחד איתו, וחודר פנימה. מיד מתרחשים שינויים בקרום ובמעטפת: הזונה פלוסידה מתקשה, ותאי זרע נוספים לא יכולים לחדור. לכן ביצית מופרית רק מתא זרע אחד.</p>
+<p>בתוך הביצית נוצר קרום סביב החומר התורשתי של תא הזרע, ונוצר גרעין זכרי עם 30 כרומוזומים. סיבים בתא מקרבים את הגרעין הזכרי ואת הגרעין הנקבי (30), והם מתאחדים. נוצרה <b>זיגוטה</b> עם 60 כרומוזומים. <b>הפריה</b> היא האיחוד של תא הזרע והביצית.</p></div>
  
 </section>
 <section data-id="k20" class="slide" data-title="הפריה: זכר או נקבה?">
@@ -850,6 +1302,50 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">איור: מתוך מצגת אתר מורי החקלאות, משרד החינוך</div>
+ <div class="expl"><p>ההפריה מתרחשת בחצוצרה, בחלק העליון שלה (המשפך). העובר מתחלק בחצוצרה ומגיע לרחם אחרי כ־4 ימים.</p>
+<p>המין של העגל נקבע ברגע ההפריה, ותא הזרע קובע אותו. בפרה בכל ביצית יש כרומוזום X. בפר מחצית מתאי הזרע נושאים X ומחציתם Y. ביצית + X = עגלה (XX). ביצית + Y = עגל (XY). היום ממיינים תאי זרע במעבדה לפי X ו־Y. עם זרמה ממוינת X כ־90% מהוולדות נקבות.</p>
+<p><b>תאומים זהים</b> נוצרים מביצית אחת ותא זרע אחד: העובר מתפצל לשניים בשלב מוקדם. לכן הם תמיד מאותו מין. <b>תאומים לא זהים</b> נוצרים משתי ביציות ושני תאי זרע, ויכולים להיות זכר ונקבה.</p></div>
+ 
+</section>
+
+<section data-id="m_afterfert" class="slide" data-title="מזיגוטה לעובר">
+ <div class="bar">🫧 אחרי ההפריה: מזיגוטה לעובר</div>
+ <div class="body">
+  <div class="flow" style="margin-bottom:22px;--c:var(--grn)">
+   <div class="st"><i>1</i> יום 1: <b>זיגוטה</b>, תא אחד, 60 כרומוזומים</div><div class="ar">⬅</div>
+   <div class="st"><i>2</i> חלוקות מיטוזה: 2 ← 4 ← 8 ← 16 תאים, בתוך החצוצרה</div><div class="ar">⬅</div>
+   <div class="st"><i>3</i> יום 4–5: כדור תאים מגיע לרחם</div><div class="ar">⬅</div>
+   <div class="st" style="background:#e3efdc"><i>4</i> יום 7–8: עובר עם חלל פנימי (בלסטוציסט). כך שוטפים עוברים להשתלה</div>
+  </div>
+  <div class="row" style="gap:24px">
+   <div class="card" style="flex:1;--c:var(--org)"><h3>⏱️ חלון קצר</h3><p>ביצית חיה כ־<b>8–12 שעות</b> אחרי הביוץ. אם לא הופרתה, היא מתנוונת. תאי זרע חיים בדרכי המין של הפרה כ־24–48 שעות. לכן מזריעים <b>לפני</b> הביוץ.</p></div>
+   <div class="card" style="flex:1;--c:var(--pink)"><h3>🧬 התמיינות</h3><p>כל התאים מקבלים אותו מידע תורשתי במיטוזה. בהמשך כל קבוצת תאים מבטאת גנים אחרים, ונוצרים רקמות ואיברים שונים.</p></div>
+   <div class="card" style="flex:1;--c:var(--blu)"><h3>🔗 הקשר לאם</h3><p>מיום 15–17 העובר מפריש חומר שמונע את התנוונות הגופיף הצהוב, ופרוגסטרון נשאר גבוה. מיום 20 בערך העובר נצמד לדופן הרחם.</p></div>
+  </div>
+ </div>
+ <div class="expl"><p>מיד אחרי ההפריה הזיגוטה מתחילה להתחלק בחלוקות מיטוזה: 2, 4, 8, 16 תאים. החלוקות מתרחשות בחצוצרה, והעובר הצעיר נע לאט לכיוון הרחם. אחרי 4–5 ימים הוא מגיע לרחם, ובגיל 7–8 ימים נוצר כדור תאים עם חלל, בלסטוציסט. בשלב הזה שוטפים עוברים מהרחם להשתלה.</p>
+<p>הביצית חיה רק 8–12 שעות אחרי הביוץ. אם לא פגשה תא זרע, היא מתנוונת. לכן חשוב שתאי הזרע יגיעו לחצוצרה לפני הביוץ.</p>
+<p>בשבוע השלישי העובר מפריש חומר, ובעקבותיו הרחם לא מפריש PGF2α והגופיף הצהוב לא מתנוון. כך הפרוגסטרון נשאר גבוה, ואין ייחום. בהמשך העובר נצמד לדופן הרחם ונוצרת השליה.</p></div>
+ 
+</section>
+
+<section data-id="m_fertq" class="slide" data-title="✏️ שאלות הסבר: הפריה">
+ <div class="bar">✏️ תרגול: הסבירו!</div>
+ <div class="body" style="top:190px">
+  <div class="row" style="gap:28px">
+   <div class="quiz" data-ok="ד">
+    <div class="qsrc">🎮 תרגול · בהשראת מצגת מט"ח</div>
+    <div class="qq" style="font-size:33px">ביצית יצאה מהשחלה הימנית של פרה. באיזה מסלול היא עברה?</div>
+    <div class="opts"><button data-k="א">א. שחלה ימנית ← שחלה שמאלית ← רחם</button><button data-k="ב">ב. שחלה ← חצוצרה ← נרתיק ← רחם</button><button data-k="ג">ג. שחלה ← צוואר הרחם ← רחם</button><button data-k="ד">ד. שחלה ← משפך ← חצוצרה ← קרן הרחם הימנית</button></div>
+    <div class="why">✔ <b>ד.</b> הביצית נקלטת במשפך, עוברת בחצוצרה, ואם הופרתה, העובר ממשיך לקרן הרחם באותו צד.</div>
+   </div>
+   <div class="col" style="flex:1;gap:14px">
+    <div class="card" style="--c:var(--blu)"><p style="font-size:30px"><b>שאלה פתוחה.</b> לפרה יש תנועתיות נמוכה של תאי זרע בזרמה של הפר שבחרו. המזריע הזריע עמוק בגוף הרחם ולא בנרתיק. הסבירו למה זה מעלה את הסיכוי להפריה.</p></div>
+    <button class="reveal">👀 תשובה מוצעת</button>
+    <div class="ans">בהזרעה בגוף הרחם תאי הזרע לא צריכים לעבור את צוואר הרחם. בצוואר הרחם ובנרתיק רבים מהם מתים או יוצאים החוצה. כך יותר תאי זרע מגיעים לחצוצרה, שם מתרחשת ההפריה.</div>
+   </div>
+  </div>
+ </div>
  
 </section>
 <section data-id="k21" class="slide" data-title="🎯 שאלות: הפריה ותאומים">
@@ -886,6 +1382,32 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילום: Homoatrox, ויקישיתוף, CC BY-SA 3.0</div>
+ <div class="expl"><p>בהרבעה טבעית פר אחד מרביע עשרות פרות בשנה. בהזרעה מלאכותית מהזלפה אחת של פר מכינים מאות מנות זרמה, כי בכל הזלפה יש מיליארדי תאי זרע, ולהזרעה מספיקים כ־10–20 מיליון. זרמה קפואה נשמרת שנים רבות, ולכן פר אחד יכול להוליד עשרות אלפי עגלים, גם אחרי מותו.</p>
+<p>היתרונות: שיפור גנטי מהיר, כי כל הרפתות משתמשות בפרים הטובים ביותר; מניעת מחלות שעוברות בהזדווגות; אין צורך להחזיק פר, שהוא מסוכן ויקר; ובדיקת הזרמה במיקרוסקופ לפני השימוש.</p></div>
+ 
+</section>
+
+<section data-id="m_aigoals" class="slide" data-title="הזרעה מלאכותית: מטרות והיסטוריה">
+ <div class="bar">💉 הזרעה מלאכותית: למה, ואיך זה התחיל בארץ?</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="col" style="flex:1;gap:16px">
+    <div class="card" style="--c:var(--grn)"><h3>🎯 מטרות</h3><ul class="pts sm" style="--c:var(--grn)"><li><b>טיפוח:</b> בחירת התכונות הרצויות לרפתן ושיפור העדר</li><li><b>מניעת מחלות:</b> אין מגע ישיר בין פר לפרה</li></ul></div>
+    <div class="card" style="--c:var(--blu)"><h3>🔧 מה כולל התהליך?</h3><ul class="pts sm" style="--c:var(--blu)"><li>בחירת פרים לרבייה ובדיקתם</li><li>קבלת הזרמה ובדיקתה</li><li>מיהול, חלוקה לקשיות והקפאה</li><li>טכניקת ההזרעה ברפת</li></ul></div>
+   </div>
+   <div class="card" style="flex:1.15;--c:var(--org)"><h3>🇮🇱 ציר הזמן</h3>
+    <div class="flow v" style="--c:var(--org)">
+     <div class="st"><i>1948</i> 14,000 פרות הוזרעו ב־21 מרכזי הזרעה קטנים</div>
+     <div class="st"><i>1952</i> מתחיל איחוד: 14 אגודות הזרעה אזוריות</div>
+     <div class="st"><i>⬇</i> נשארות שתיים: <b>"און"</b> בצפון ו<b>"השרות"</b> בדרום</div>
+     <div class="st" style="background:#fbe6cf"><i>2001</i> האיחוד: <b>"שיאון"</b>, החברה הישראלית להזרעה מלאכותית וטיפוח</div>
+    </div></div>
+  </div>
+  <div class="wow" style="margin-top:20px;font-size:31px">🐄 היום כמעט כל פרות החלב בארץ מוזרעות בהזרעה מלאכותית, והרפתנים בוחרים פרים מהקטלוג של שיאון</div>
+ </div>
+ <div class="expl"><p>להזרעה מלאכותית שתי מטרות עיקריות: <b>טיפוח</b>, כלומר בחירה בתכונות שהרפתן רוצה בהן ושיפור העדר מדור לדור, ו<b>מניעת מחלות</b>, כי אין מגע ישיר בין הפר לפרה.</p>
+<p>התהליך כולל בחירה של פרים לרבייה, איסוף הזרמה ובדיקתה, מיהול, חלוקה לקשיות והקפאה, ובסוף הזרעה של הפרה ברפת במועד הנכון.</p>
+<p>בארץ ההזרעה המלאכותית התחילה בשנות הארבעים. ב־1948 הוזרעו כ־14,000 פרות ב־21 מרכזים קטנים. בהמשך המרכזים התאחדו לשתי אגודות, "און" בצפון ו"השרות" בדרום, וב־2001 הן התאחדו לחברה אחת: <b>שיאון</b>. היום כמעט כל פרות החלב בארץ מוזרעות בזרמה של שיאון.</p></div>
  
 </section>
 <section data-id="k23" class="slide" data-title="מהפר ועד הקש">
@@ -908,6 +1430,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילומים: Maria Nua, ויקישיתוף, CC BY-SA 4.0 · U.S. Fish and Wildlife Service, נחלת הכלל</div>
+ <div class="expl"><p>בשיאון אוספים זרמה מהפרים כמה פעמים בשבוע. כל הזלפה נבדקת במעבדה. בודקים את <b>נפח</b> הזרמה, את <b>ריכוז</b> תאי הזרע, את <b>התנועתיות</b> שלהם (כמה אחוזים נעים קדימה), ואת <b>המבנה</b> שלהם (כמה תאים תקינים). זרמה שלא עומדת בדרישות נפסלת.</p>
+<p>אחר כך מוהלים את הזרמה בנוזל מזין ומגן, מחלקים אותה לקשיות דקות של 0.25 מ"ל, ומקפיאים בחנקן נוזלי ב־196 מעלות מתחת לאפס. בטמפרטורה הזו תאי הזרע לא פעילים, והם נשמרים שנים. ברפת מפשירים קשית במים חמימים (35–37 מעלות) לפני ההזרעה.</p></div>
  
 </section>
 <section data-id="k24" class="slide" data-title="איך מזריעים">
@@ -927,6 +1451,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילום: Aleks, ויקישיתוף, CC BY-SA 3.0</div>
+ <div class="expl"><p>המזריע בוחר פר לפי ספר העדר ולפי המטרה של הרפת, ומפשיר קשית. הוא מכניס יד אחת לחלחולת (רקטום) של הפרה, מוצא דרך הדופן את צוואר הרחם ומחזיק אותו. ביד השנייה הוא מכניס את אקדח ההזרעה דרך הנרתיק, ומעביר אותו בעדינות דרך הקפלים של צוואר הרחם.</p>
+<p>את הזרמה הוא מניח <b>בגוף הרחם</b>, מעט אחרי צוואר הרחם. כך תאי הזרע לא צריכים לעבור את צוואר הרחם, ויותר מהם מגיעים לחצוצרה. כל הפעולה נמשכת כ־3 דקות. כל ההזרעות נרשמות בספר העדר.</p></div>
  
 </section>
 <section data-id="k25" class="slide" data-title="היריון ואבחון היריון">
@@ -942,6 +1468,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="card" style="flex:1;--c:var(--pink)"><h3>⏳ משך ההיריון בפרה</h3><p><span class="num" style="font-size:60px;color:var(--pink)">283</span> יום בערך, כ־9 חודשים (כמו אצל אדם)</p></div>
   </div>
  </div>
+ <div class="expl"><p>אחרי ההזרעה רוצים לדעת מהר אם הפרה בהיריון. אם לא, צריך להזריע אותה שוב בייחום הבא. הסימן הראשון: הפרה לא חוזרת לייחום 21 יום אחרי ההזרעה.</p>
+<p><b>בדיקת פרוגסטרון</b> בדם או בחלב 21–24 יום אחרי ההזרעה: פרוגסטרון גבוה מראה שהגופיף הצהוב עדיין פעיל, ולכן כנראה יש היריון. פרוגסטרון נמוך מראה שאין היריון. <b>אולטרסאונד</b> מגיל 28–35 יום מראה את העובר ואת דופק הלב. <b>מישוש רקטלי</b> של הרחם, בידי וטרינר, אפשרי מיום 35–45 בערך.</p></div>
  
 </section>
 <section data-id="n_preg" class="slide" data-title="מה קורה ברחם בהיריון">
@@ -959,6 +1487,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="card" style="flex:1;--c:var(--org)"><h3>⚠️ ספיגת עובר והפלה</h3><p>עובר שמת מוקדם נספג, והפרה חוזרת לייחום מאוחר. מחלות, חום גבוה ותזונה לקויה מגבירים הפלות.</p></div>
   </div>
  </div>
+ <div class="expl"><p>אחרי 4 ימים העובר מגיע לרחם, וכשבועיים הוא חופשי בתוכו וניזון מהפרשות רירית הרחם. ביום 15–17 העובר מפריש חומר, והגופיף הצהוב נשמר. בערך מיום 20 העובר נצמד לדופן הרחם, ומתפתחת <b>השליה</b>.</p>
+<p>בשליה כלי הדם של האם ושל העובר קרובים מאוד, אבל הדם לא מתערבב. חמצן ומזון עוברים מהאם לעובר, ופסולת ופחמן דו־חמצני עוברים מהעובר לאם. בפרה ובכבשה השליה מחוברת לרחם בעשרות "כפתורים".</p>
+<p>כל ההיריון הפרוגסטרון גבוה: אין ייחום, שריר הרחם רגוע, וצוואר הרחם סגור בפקק ריר. עובר שמת מוקדם נספג, והפרה חוזרת לייחום באיחור. עקת חום, מחלות ותזונה לקויה מגבירים הפלות.</p></div>
  
 </section>
 <section data-id="k26" class="slide" data-title="השוואה בין מינים">
@@ -980,6 +1511,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילומים: מתוך מצגת אתר מורי החקלאות, משרד החינוך · Scott Bauer, USDA, נחלת הכלל</div>
+ <div class="expl"><p>פרה, כבשה ועז הם מעלי גירה, ומערכת הרבייה שלהם דומה. ההבדלים העיקריים בזמנים. לפרה מחזור של 21 יום, והיא מתייחמת כל השנה. לכבשה מחזור של 17 יום, ולעז 21 יום, ושתיהן מתרבות בעיקר בסתיו.</p>
+<p>ההיריון בפרה נמשך כ־283 יום, ובכבשה ובעז כ־150 יום. פרה ממליטה בדרך כלל עגל אחד. כבשה ועז ממליטות לעיתים קרובות 2 ואפילו 3 ולדות, ובכבשת אסף שיעור התאומים גבוה.</p></div>
  
 </section>
 <section data-id="k27" class="slide" data-title="המלטה ושנת חיים של פרה">
@@ -1002,6 +1535,32 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילומים: Basile Morin, ויקישיתוף, CC BY 4.0 · Uberprutser, ויקישיתוף, CC BY-SA 3.0</div>
+ <div class="expl"><p>בהמלטה תקינה יוצאות קודם רגלי הקדמיות של העגל, והראש מונח עליהן. אחרי ההמלטה הפרה מלקקת את העגל, והליקוק מייבש אותו ומעודד נשימה ועמידה. תוך כמה שעות יוצאת השליה.</p>
+<p>החלב הראשון, <b>קולוסטרום</b>, עשיר בנוגדנים. העגל נולד בלי נוגדנים, והמעי שלו יכול לספוג נוגדנים רק ב־24 השעות הראשונות. לכן משקים אותו קולוסטרום בשעות הראשונות.</p>
+<p>בשנה של פרת חלב: המלטה ← תחלובה של כ־10 חודשים ← הזרעה כ־60–90 יום אחרי ההמלטה ← כחודשיים לפני ההמלטה הבאה מפסיקים לחלוב (<b>תקופת יובש</b>). בתקופת היובש רקמת העטין מתחדשת, ובתחלובה הבאה התנובה גבוהה יותר.</p></div>
+ 
+</section>
+
+<section data-id="m_numbers" class="slide" data-title="המספרים שחייבים לדעת">
+ <div class="bar">🔢 המספרים של הרבייה בבקר ובצאן</div>
+ <div class="body" style="top:180px">
+  <div class="card" style="--c:var(--grn);margin-bottom:16px;padding:14px 22px"><p style="font-size:30px"><b>ייחום</b> = פרק זמן קצר במחזור, שבו הנקבה מוכנה להזדווגות: היא מקבלת את הזכר (עומדת לעלייה), ורמת האסטרוגן בדם גבוהה.</p></div>
+  <table class="tb" style="font-size:29px">
+   <tr><th style="width:34%"></th><th>🐄 פרה</th><th>🐑 כבשה</th></tr>
+   <tr><td>אורך מחזור הייחום</td><td>21 יום (18–24)</td><td>17 יום</td></tr>
+   <tr><td>משך הייחום</td><td>כ־12–18 שעות</td><td>כ־24–36 שעות</td></tr>
+   <tr><td>מתי הביוץ?</td><td>כ־10–14 שעות <b>אחרי סוף</b> הייחום</td><td>לקראת סוף הייחום</td></tr>
+   <tr><td>משך ההיריון</td><td>כ־283 יום (9 חודשים)</td><td>כ־150 יום (5 חודשים)</td></tr>
+   <tr><td>הזרעה / הרבעה ראשונה</td><td>גיל 13–15 חודשים, לפי משקל</td><td>גיל 7–12 חודשים</td></tr>
+   <tr><td>תקופת יובש לפני המלטה</td><td>כ־50–60 יום</td><td>—</td></tr>
+   <tr><td>מרווח בין המלטות (יעד)</td><td>כ־12–13 חודשים</td><td>8–12 חודשים</td></tr>
+  </table>
+  <button class="reveal" style="margin-top:14px">🤔 האם פרה יכולה להמליט פעמיים באותה שנה?</button>
+  <div class="ans">לא. ההיריון לבדו נמשך כ־283 יום, כ־9 חודשים. גם אם הפרה מתעברת מיד אחרי המלטה, ההמלטה הבאה תהיה רק כ־9–10 חודשים אחר כך, ובפועל אחרי כ־12–13 חודשים.</div>
+ </div>
+ <div class="expl"><p>הטבלה מרכזת את המספרים שחוזרים בשאלות הבגרות על בקר וצאן. כדאי לזכור במיוחד: מחזור 21 יום בפרה ו־17 בכבשה; היריון 283 יום בפרה ו־150 בכבשה.</p>
+<p><b>ייחום</b> הוא פרק זמן קצר במחזור, שבו הנקבה מוכנה להזדווגות. בפרה הביוץ מתרחש אחרי סוף הייחום, ובכבשה לקראת סוף הייחום. לכן מזריעים באמצע הייחום או בסופו.</p>
+<p>פרה לא יכולה להמליט פעמיים בשנה: ההיריון לבדו נמשך כ־9 חודשים. היעד ברפת הוא המלטה כל 12–13 חודשים.</p></div>
  
 </section>
 <section data-id="n_calv" class="slide" data-title="שלבי ההמלטה">
@@ -1018,6 +1577,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
   <div class="wow" style="margin-top:18px;font-size:30px">🧪 מה מתחיל את ההמלטה? הורמונים מהעובר ← ירידת פרוגסטרון, עליית אסטרוגן, פרוסטגלנדין ואוקסיטוצין ← התכווצויות</div>
  </div>
+ <div class="expl"><p>כמה ימים לפני ההמלטה רואים סימנים: העטין מתמלא ומתנפח, הרצועות ליד בסיס הזנב נרפות, הפות נפוחה, ופקק הריר שסגר את צוואר הרחם יוצא. הפרה אינה שקטה ומתרחקת מהעדר.</p>
+<p><b>שלב 1</b>, פתיחת צוואר הרחם (2–6 שעות): הרחם מתכווץ, והצוואר נפתח. <b>שלב 2</b>, יציאת העגל (חצי שעה עד שעתיים): שק המים מופיע ונקרע, והפרה לוחצת. קודם יוצאות רגלי הקדמיות והראש. <b>שלב 3</b>, יציאת השליה (עד 12 שעות). שליה שלא יצאה תוך 12–24 שעות היא שליה עצורה, ומגבירה את הסיכון לדלקת רחם.</p>
+<p>בהמלטה פועלים הורמונים: הפרוגסטרון יורד, ואסטרוגן, PGF2α ואוקסיטוצין עולים ומגבירים את התכווצויות הרחם.</p></div>
  
 </section>
 <section data-id="k28" class="slide" data-title="פוריות">
@@ -1035,6 +1597,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
   <div class="wow" style="margin-top:20px;font-size:32px">🇮🇱 בישראל הקיץ חם, ולכן מצננים את הפרות במקלחות ובמאווררים. הצינון שומר על אכילה, חלב ופוריות.</div>
  </div>
+ <div class="expl"><p>בודקים את הפוריות של העדר בכמה מדדים: <b>שיעור ההתעברות</b> (כמה מתוך ההזרעות הסתיימו בהיריון), מספר ההזרעות להתעברות, מספר הימים מהמלטה להתעברות, והמרווח בין המלטות.</p>
+<p>הפוריות יורדת בגלל עקת חום בקיץ, איתור ייחום לא טוב, הזרעה בזמן לא נכון, תזונה לא מאוזנת (במיוחד אחרי ההמלטה), מחלות רחם ושליה עצורה, וזרמה באיכות נמוכה. פרות שמייצרות הרבה חלב נמצאות לעיתים במאזן אנרגיה שלילי בתחילת התחלובה, והפוריות שלהן נמוכה יותר.</p>
+<p>בקיץ מצננים את הפרות במקלחות ומאווררים, במיוחד לפני ההזרעה ואחריה.</p></div>
  
 </section>
 <section data-id="n_infert" class="slide" data-title="בעיות פוריות">
@@ -1050,6 +1615,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <tr><td>פרימרטין</td><td>עגלה שנולדה כתאומה של זכר</td><td>כ־90% עקרות</td></tr>
   </table>
  </div>
+ <div class="expl"><p>כשהשליה לא יוצאת אחרי ההמלטה (<b>שליה עצורה</b>), חיידקים מתרבים ברחם ונגרמת דלקת רחם. הפרה חוזרת למחזור באיחור ומתעברת בקושי. <b>ציסטה בשחלה</b> היא זקיק שגדל ולא בייץ, בדרך כלל כי לא היה שיא LH. הפרה לא מתייחמת כרגיל.</p>
+<p><b>ייחום שקט</b>: יש ביוץ, אבל אין סימני ייחום ברורים, והרפתן לא מזריע. זה נפוץ בקיץ ובפרות שמייצרות הרבה חלב. <b>מוות עוברי מוקדם</b>: העובר מת ונספג, למשל בעקת חום. הפרה חוזרת לייחום מאוחר מהצפוי. בפר, חום גבוה או אשך טמיר פוגעים בזרמה.</p></div>
  
 </section>
 <section data-id="k29" class="slide" data-title="🎮 חידה: הקיץ ברפת">
@@ -1080,6 +1647,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
     <ul class="pts" style="--c:var(--org)"><li>הזנה מאוזנת</li><li>צינון בקיץ</li><li>בריאות וחיסונים</li><li>רפת נוחה וחליבה טובה</li></ul></div>
   </div>
  </div>
+ <div class="expl"><p>כל תכונה של פרה, כמו תנובת החלב, נקבעת גם בתורשה וגם בסביבה. <b>שיפור גנטי (טיפוח)</b> הוא בחירה של ההורים הטובים ביותר לרבייה. התוצאה עוברת לצאצאים ונשארת בעדר לדורות, אבל לוקח זמן לראות אותה: כל דור בבקר הוא כשנתיים.</p>
+<p><b>שיפור ממשקי</b> הוא שיפור בתנאים: הזנה, צינון, בריאות, חליבה. התוצאה מהירה, אבל היא נמשכת רק כל עוד התנאים נשמרים, והיא לא עוברת לצאצאים.</p>
+<p>העלייה בתנובת החלב בישראל, מכ־4,000 ליטר בשנות החמישים לכ־12,000 היום, היא תוצאה של שניהם יחד.</p></div>
  
 </section>
 <section data-id="n_methods" class="slide" data-title="דרכי הטיפוח">
@@ -1094,6 +1664,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="card" style="flex:1 1 30%;--c:var(--ink)"><h3>🧩 שילוב</h3><p>תוכנית טיפוח שמשלבת כמה דרכים, כמו בעדר הישראלי</p></div>
   </div>
  </div>
+ <div class="expl"><p>יש כמה דרכים לשפר גנטית את העדר. <b>ייבוא גזעים</b>: הבאת גזע טוב מחו"ל, כמו ההולשטיין. <b>סלקציה</b>: בחירת בעלי החיים המצטיינים כהורים לדור הבא. <b>הכוונת זיווגים</b>: בחירה איזה פר יזריע איזו פרה, למשל כדי לשפר תכונה חלשה ולמנוע הרבעת קרובים.</p>
+<p><b>הכלאה</b> בין גזעים: הצאצאים משלבים תכונות של שני הגזעים, ולפעמים יש להם און כלאיים. <b>הנדסה גנטית</b>: שינוי מכוון של הגנים במעבדה. בדרך כלל משלבים כמה שיטות בתוכנית טיפוח אחת.</p></div>
  
 </section>
 <section data-id="k31" class="slide" data-title="ספר העדר">
@@ -1111,6 +1683,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילום: USDA, נחלת הכלל</div>
+ <div class="expl"><p>ב<b>ספר העדר</b> יש "תעודת זהות" לכל פרה: מספר הזיהוי שלה (בתג האוזן), תאריך לידה, האב והאם, כל ההזרעות, ההתעברויות וההמלטות, כמות החלב ואחוזי השומן והחלבון, ומחלות וטיפולים.</p>
+<p>בעזרת ספר העדר הרפתן יודע אילו פרות הכי טובות, ואיזו פרה בעייתית. הנתונים מכל הרפתות בארץ מרוכזים במאגר ארצי, ומהם מחשבים את הערך הגנטי של כל פר במבחן צאצאים. בלי ספר עדר אי אפשר לעשות טיפוח מבוקר.</p></div>
  
 </section>
 <section data-id="k32" class="slide" data-title="סלקציה ומבחן צאצאים">
@@ -1130,6 +1704,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="wow" style="flex:1;font-size:31px">🧬 היום: <b>בדיקה גנומית</b> מ־DNA של עגל צעיר מקצרת את הזמן</div>
   </div>
  </div>
+ <div class="expl"><p>ב<b>סלקציה</b> משאירים לרבייה רק את בעלי החיים עם התכונות הטובות, ומוציאים מהעדר את החלשים. בפרות קל לבחור: מודדים את החלב שלהן. אבל איך בוחרים פר? לפר אין חלב.</p>
+<p>לכן עושים <b>מבחן צאצאים</b>: מזריעים בזרמה של פר צעיר פרות רבות ברפתות שונות. אחרי כ־4–5 שנים בודקים את תנובת החלב של בנותיו, ומשווים לבנות של פרים אחרים. פר שבנותיו טובות מהממוצע נבחר להזרעות רבות.</p>
+<p>היום יש גם <b>מבחן גנומי</b>: בודקים את ה־DNA של העגל עוד כשהוא צעיר, ומעריכים את הערך הגנטי שלו. כך החיסכון בזמן גדול.</p></div>
  
 </section>
 <section data-id="k33" class="slide" data-title="הכלאה והטרוזיס">
@@ -1146,6 +1723,9 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   <div class="wow" style="margin-top:24px;font-size:32px">🇮🇱 <b>אסף</b> = עוואסי (עמידה לאקלים) × מזרח פריזית (הרבה חלב וטלאים). פותחה בישראל.</div>
  </div>
  <div class="credit">צילומים: Keith Weller, USDA, נחלת הכלל · بدارين, ויקישיתוף, CC BY-SA 3.0</div>
+ <div class="expl"><p><b>הכלאה</b> היא הזדווגות בין פרטים משני גזעים שונים. הצאצא, <b>מכלוא</b>, מקבל תכונות משני ההורים. למשל, בבקר לבשר מכליאים גזעים שונים, ובכבשת אסף שילבו גזע מקומי עם גזע מחו"ל.</p>
+<p><b>און כלאיים (הטרוזיס)</b>: לפעמים המכלוא טוב יותר מהממוצע של שני ההורים, בתכונות כמו חיוניות, קצב גדילה ופוריות. בבגרות: "תכונותיו טובות יותר משל הוריו".</p>
+<p>ההשפעה חזקה בדור הראשון (F1), ונחלשת כשמזווגים מכלואים זה עם זה.</p></div>
  
 </section>
 <section data-id="n_ivf" class="slide" data-title="הפריה חוץ גופית">
@@ -1163,6 +1743,8 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
    <div class="card" style="flex:1;--c:var(--red)"><h3>❌ חסרונות</h3><p>יקר, דורש מעבדה וצוות מומחה, ושיעור ההצלחה נמוך מהזרעה רגילה.</p></div>
   </div>
  </div>
+ <div class="expl"><p>בהפריה חוץ גופית ההפריה מתרחשת במעבדה ולא בחצוצרה. נותנים לפרה טיפול הורמונלי, וזקיקים רבים גדלים בשחלות. שואבים מהם ביציות בעזרת מחט ובהנחיית אולטרסאונד. במעבדה מערבבים את הביציות עם תאי זרע, וההפריה מתרחשת בכלי. העוברים גדלים כשבוע, ואז משתילים אותם ברחם של פרה מקבלת או מקפיאים.</p>
+<p>השיטה מאפשרת לקבל עוברים רבים מפרה מצטיינת, גם מפרה שלא מתעברת בדרך הרגילה. באדם משתמשים בה כשהחצוצרות חסומות, כשתאי הזרע מעטים או חלשים, או כשיש צורך בתרומת ביצית.</p></div>
  
 </section>
 <section data-id="k34" class="slide" data-title="השתלת עוברים">
@@ -1183,6 +1765,25 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   </div>
  </div>
  <div class="credit">צילומים: Aspron, נחלת הכלל · Saravanan Durairaj, ויקישיתוף, CC BY-SA 4.0</div>
+ <div class="expl"><p>בהשתלת עוברים פרה תורמת מצטיינת מקבלת FSH, ומבייצת כמה ביציות בבת אחת. מזריעים אותה מפר מצטיין. אחרי 7 ימים שוטפים מהרחם שלה את העוברים, בודקים אותם במיקרוסקופ, ומשתילים כל עובר ברחם של פרה מקבלת (פונדקאית) שהמחזור שלה מסונכרן. אפשר גם להקפיא את העוברים.</p>
+<p>כך פרה אחת יכולה להוליד עשרות עגלים בשנה במקום אחד. הפונדקאית נותנת רחם, מזון ושליה, אבל לא גנים: העגל מקבל את כל המידע התורשתי מהתורמת ומהפר.</p></div>
+ 
+</section>
+
+<section data-id="m_etimport" class="slide" data-title="השתלת עוברים: ייבוא גזע">
+ <div class="bar">✈️ השתלת עוברים: הדרך המהירה להביא גזע חדש</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="card" style="flex:1;--c:var(--grn)"><h3>🧫 השתלת עוברים מיובאים</h3><p>מייבאים עוברים קפואים של גזע שאין בארץ ומשתילים אותם בפרות מקומיות (פונדקאיות). העגלים שנולדים הם <b class="k">טהורי גזע</b>: המידע התורשתי שלהם כולו מההורים בחו״ל.</p></div>
+   <div class="card" style="flex:1;--c:var(--org)"><h3>💉 לעומת זרמה או פרים מיובאים</h3><p>פר מיובא או זרמה מיובאת מפרים פרות מקומיות. נולדים <b>מכלואים</b>: חצי מהגזע החדש וחצי מהגזע המקומי. כדי להגיע לגזע טהור צריך כמה דורות.</p></div>
+  </div>
+  <div class="row" style="gap:26px;margin-top:22px">
+   <div class="wow" style="flex:1;font-size:31px">🐄 הפונדקאית נותנת רחם ומזון. היא לא מעבירה לעגל גנים.</div>
+   <div class="col" style="flex:1;gap:10px"><button class="reveal">🤔 למה זו הדרך המהירה ביותר?</button><div class="ans">כבר בדור הראשון נולדים עגלים טהורי גזע. בייבוא זרמה צריך כמה דורות של הכלאות חוזרות, וכל דור בבקר לוקח כשנתיים.</div></div>
+  </div>
+ </div>
+ <div class="expl"><p>כשרוצים להביא לארץ גזע חדש, אפשר לייבא פרים או זרמה, ואז מזריעים פרות מקומיות. אבל הוולדות הם מכלואים: חצי מהגזע החדש וחצי מהגזע המקומי. כדי להגיע לגזע טהור צריך כמה דורות של הכלאות חוזרות, וכל דור בבקר לוקח כשנתיים.</p>
+<p>אם מייבאים עוברים קפואים ומשתילים אותם בפרות מקומיות, העגלים שנולדים הם <b>טהורי גזע</b> כבר בדור הראשון, כי כל המידע התורשתי שלהם מההורים בחו"ל. לכן זו הדרך המהירה ביותר.</p></div>
  
 </section>
 <section data-id="k35" class="slide" data-title="🎯 שאלות טיפוח + התשובה לפתיח">
@@ -1205,6 +1806,21 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
   <button class="reveal">👀 התשובה לסקר משקף 2</button>
   <div class="ans wow" style="font-size:32px">🧬 + 🌾 <b>כל התשובות נכונות!</b> כמחצית מהעלייה בחלב מיוחסת לשיפור גנטי (הזרעה מלאכותית, ספר העדר, מבחן צאצאים) והשאר לשיפור בממשק (הזנה, צינון, בריאות).</div>
  </div>
+ 
+</section>
+
+<section data-id="m_ethics" class="slide" data-title="היבטים אתיים">
+ <div class="bar">⚖️ התערבות ברבייה: מה עם רווחת בעלי החיים?</div>
+ <div class="body">
+  <div class="row" style="gap:26px">
+   <div class="card" style="flex:1;--c:var(--grn)"><h3>🌾 למה מתערבים?</h3><p>אוכלוסיית האדם גדלה, ונדרש יותר מזון. הזרעה מלאכותית, סנכרון, השתלת עוברים וטיפוח הגדילו מאוד את תנובת החלב והבשר. מאז תחילת הטיפוח בארץ תנובת החלב לפרה עלתה פי כמה.</p></div>
+   <div class="card" style="flex:1;--c:var(--red)"><h3>⚠️ מה המחיר?</h3><p>בעלי חיים חיים בתנאים שונים מאוד מהטבע, ומחזור החיים שלהם משתנה באופן מלאכותי. טיפוח לתנובה גבוהה מאוד קשור לירידה בפוריות ולעלייה בבעיות בריאות.</p></div>
+   <div class="card" style="flex:1;--c:var(--blu)"><h3>🛡️ מה עושים?</h3><p>בישראל יש חוק להגנת בעלי חיים ותקנות לרפתות. רפת טובה מספקת צל וצינון, מזון ומים, טיפול וטרינרי, ומונעת סבל שאין בו צורך.</p></div>
+  </div>
+  <div class="quiz poll two" style="margin-top:18px"><div class="qq" style="font-size:32px">🗳️ דיון: האם מותר לסנכרן ייחום בהורמונים רק לנוחות הרפתן?</div><div class="opts"><button data-k="א">כן, זה לא פוגע בפרה</button><button data-k="ב">כן, אבל רק עם פיקוח וטרינרי</button><button data-k="ג">לא, צריך לתת לטבע לפעול</button><button data-k="ד">תלוי במצב הפרה</button></div></div>
+ </div>
+ <div class="expl"><p>התערבות האדם ברבייה הגדילה מאוד את כמות המזון: יותר חלב, יותר בשר ויותר ביצים מכל בעל חיים. זה חשוב, כי אוכלוסיית העולם גדלה.</p>
+<p>מצד שני, בעלי החיים במשק חיים בתנאים שונים מאוד מהטבע, והאדם משנה את מחזור החיים שלהם. טיפוח לתנובה גבוהה קשור לירידה בפוריות ולבעיות בריאות. לכן יש בישראל חוק להגנת בעלי חיים ותקנות לרפתות, וחובה לשמור על רווחת בעלי החיים: צל וצינון, מזון ומים, טיפול וטרינרי ומניעת סבל מיותר.</p></div>
  
 </section>
 <section data-id="k36" class="slide" data-title="5 דברים לזכור">
@@ -1276,7 +1892,7 @@ table.tb{border-collapse:separate;border-spacing:0;width:100%;background:var(--c
     <div class="qsrc">בגרות קיץ 2025 · שאלה 3</div>
     <div class="qq" style="font-size:31px">איזה איבר אינו שייך למערכת הרבייה של הפרה?</div>
     <div class="opts"><button data-k="א">א. רחם</button><button data-k="ב">ב. חצוצרה</button><button data-k="ג">ג. עטין</button><button data-k="ד">ד. שחלה</button></div>
-    <div class="why">✔ <b>ג.</b> העטין הוא בלוטת החלב. הרחם, החצוצרה והשחלה הם איברי מערכת הרבייה (שקף 9).</div>
+    <div class="why">✔ <b>ג.</b> העטין הוא בלוטת החלב. הרחם, החצוצרה והשחלה הם איברי מערכת הרבייה (שקף 14).</div>
    </div>
    <div class="quiz" data-ok="ד">
     <div class="qsrc">בגרות קיץ 2024 · שאלה 2</div>
@@ -1346,9 +1962,14 @@ const HAS=!!document.querySelector('.slide .notes');
 if(HAS&&qs.get('notes')!=='0') app.classList.add('tn');
 function fit(){const w=view.clientWidth,h=view.clientHeight,s=Math.min(w/1920,h/1080);
  stage.style.transform=`translate(${-960*s}px,${-540*s}px) scale(${s})`;stage.style.left='50%';stage.style.top='50%';}
+const xb=document.createElement('button');xb.id='xb';xb.textContent='📖 הסבר מלא';stage.appendChild(xb);
+const xp=document.createElement('div');xp.id='xp';stage.appendChild(xp);
+xb.onclick=()=>{xp.classList.toggle('show');xb.textContent=xp.classList.contains('show')?'✖ סגירת ההסבר':'📖 הסבר מלא'};
 function go(i){i=Math.max(0,Math.min(S.length-1,i));S[cur].classList.remove('on');cur=i;S[cur].classList.add('on');
  cnt.textContent=(cur+1)+' / '+S.length;const n=S[cur].querySelector('.notes');
  notes.innerHTML='<h4>👩‍🏫 למורה · שקף '+(cur+1)+': '+(S[cur].dataset.title||'')+'</h4>'+(n?n.innerHTML:'');notes.scrollTop=0;
+ const ex=S[cur].querySelector('.expl');xp.classList.remove('show');xb.textContent='📖 הסבר מלא';if(ex){xb.classList.add('on');xp.innerHTML='<h4>📖 '+(S[cur].dataset.title||'')+'</h4>'+ex.innerHTML}else{xb.classList.remove('on')}
+ if(qs.get('x')==='1'&&ex){xp.classList.add('show')}
  history.replaceState(null,'','#'+(cur+1));}
 window.addEventListener('resize',fit);
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;
@@ -1357,7 +1978,8 @@ document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;
  else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1);
  else if(HAS&&(e.key==='n'||e.key==='N'||e.key==='מ')){app.classList.toggle('tn');fit()}
  else if(e.key==='f'||e.key==='F'||e.key==='כ'){fs()}
- else if(e.key==='Escape')menu.classList.remove('show');});
+ else if(e.key==='x'||e.key==='X'||e.key==='ס'){xb.click()}
+ else if(e.key==='Escape'){menu.classList.remove('show');xp.classList.remove('show')}});
 let tx=null;view.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
 view.addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>60)go(cur+(d>0?1:-1));tx=null});
 function fs(){if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.()}
