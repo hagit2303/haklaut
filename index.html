@@ -30,15 +30,18 @@ a.unit:hover{border-color:var(--accent);transform:translateY(-2px)}
   <section class="hero">
     <span class="label">דף הבית של הקורס</span>
     <h1>מדעי החקלאות: היחידות שלנו</h1>
-    <p>כאן נמצאות כל יחידות הלימוד, לפי הסדר של תוכנית הלימודים. <b>כל היחידות פתוחות תמיד</b>: אפשר להתחיל, לחזור ולעבור בין יחידות מתי שרוצים. מכל עמוד אפשר לחזור לכאן בלחיצה על 🏠.</p>
+    <p>קודם תוכנית הלימודים שלנו, ומתחתיה כל יחידות הלימוד, לפי הסדר של תוכנית הלימודים. <b>כל היחידות פתוחות תמיד</b>: אפשר להתחיל, לחזור ולעבור בין יחידות מתי שרוצים. מכל עמוד אפשר לחזור לכאן בלחיצה על 🏠.</p>
   </section>
 
+  <div class="units" id="top" style="margin-bottom:14px"></div>
   <div class="units" id="units"></div>
 
   <footer>מדעי החקלאות · חגית ברגמן · הכפר הירוק · היחידות מתבססות על חומרים מאתר מורי החקלאות ומורחבות בחומרים נוספים.</footer>
 </div>
 <script src="assets/course.js?v=202611190659"></script>
 <script>
+// בראש הדף: תוכנית הלימודים
+document.getElementById('top').innerHTML = `<a class="unit exam" href="plan.html?v=202612140800"><span class="eartag"><span>🗺</span></span><div><span class="label">תוכנית הלימודים</span><h2>התוכנית שלנו לכיתה יב</h2><p>ממה מורכב הציון בבגרות, ומה לומדים בכל חודש עד בגרות קיץ 2027.</p><span class="go">לתוכנית ←</span></div></a>`;
 // החומר לבחינה: מוצג בסוף, אחרי כל היחידות
 const EXAM = `<a class="unit exam" href="exam/rivon-a-topics.pdf" target="_blank" rel="noopener"><span class="eartag"><span>📝</span></span><div><span class="label">החומר לבחינה</span><h2>לקראת מבחן רבעון א</h2><p>נושאי הבחינה לפי תוכנית הלימודים: מבוא, החקלאות כספק מזון, הזנה ומערכת העיכול, תהליך המחקר המדעי, ותזונת בקר וצאן.</p><span class="go">פתיחת הדף ←</span></div></a>`;
 const SUMMARY = `<a class="unit exam" href="summary/sikum-hazana.pdf" target="_blank" rel="noopener"><span class="eartag"><span>📘</span></span><div><span class="label">סיכום לקראת מבחן</span><h2>סיכום: הרכב המזון, מערכת העיכול וסוגי מזונות</h2><p>כל החומר במקום אחד, עם תרשימים, צילומים ושאלות לבדיקה עצמית. אפשר גם <span style="text-decoration:underline" onclick="event.preventDefault();event.stopPropagation();location.href='summary/sikum-hazana.docx'">להוריד כקובץ וורד</span>.</p><span class="go">פתיחת הסיכום (PDF) ←</span></div></a>`;
