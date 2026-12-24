@@ -49,6 +49,9 @@ select.ok{border-color:var(--ok);background:#e2f4e8}select.no{border-color:var(-
 ol.done{padding:0 26px 0 0;margin:10px 0}ol.done li{background:#e2f4e8;border-radius:10px;padding:8px 12px;margin:6px 0}
 .sum{background:var(--plum);color:#fff;border-radius:18px;padding:18px;margin-top:14px}.sum h2{margin-top:0}
 footer{background:var(--rose);padding:16px;font-size:15px}
+.sumfb{border:2px solid var(--plum);border-radius:16px;padding:12px 14px;margin:14px 0}.sumfb h2{margin:0 0 4px}.sumfb h3{margin:14px 0 4px;font-size:18px}.sumfb p{margin:0 0 5px}
+.ri{background:var(--rose);border-radius:12px;padding:9px 12px;margin:7px 0}.ri b,.ri span{display:block}.ri .wr{color:var(--no)}
+#nm{font:500 16px Rubik,Arial;min-height:46px;border:2px solid #dcb8c8;border-radius:12px;padding:6px 10px;width:100%;max-width:320px}
 .shake{animation:s .3s}@keyframes s{30%{transform:translateX(6px)}60%{transform:translateX(-6px)}}
 @media(prefers-reduced-motion:reduce){.shake{animation:none}}
 [hidden]{display:none!important}
@@ -104,7 +107,7 @@ const N={FSH:'FSH',LH:'LH',E:'אסטרוגן',P:'פרוגסטרון'},K={FSH:'#0
 const mk=a=>{const n=a.length,s=[],m=[];for(let i=0;i<n-1;i++)s[i]=(a[i+1][1]-a[i][1])/(a[i+1][0]-a[i][0]);m[0]=s[0];m[n-1]=s[n-2];for(let i=1;i<n-1;i++)m[i]=s[i-1]*s[i]<=0?0:2*s[i-1]*s[i]/(s[i-1]+s[i]);
 return x=>{let i=0;while(i<n-2&&x>a[i+1][0])i++;const h=a[i+1][0]-a[i][0],t=(x-a[i][0])/h,u=t*t,v=u*t;return (2*v-3*u+1)*a[i][1]+(v-2*u+t)*h*m[i]+(3*u-2*v)*a[i+1][1]+(v-u)*h*m[i+1]}};
 const F={};for(const k in C)F[k]=mk(C[k]);
-let st={tab:0,s:0,a:{},miss:0,g:{},o:0,om:0,day:1};
+let st={tab:0,s:0,a:{},miss:0,g:{},o:0,om:0,gw:{},ow:[],day:1};
 try{const v=JSON.parse(localStorage.getItem('horm1'));if(v&&v.a)st={...st,...v}}catch(e){}
 const save=()=>{try{localStorage.setItem('horm1',JSON.stringify(st))}catch(e){}};
 const good=(s)=>S[s].q.every((q,j)=>(st.a[s+'-'+j]||[]).includes(q[2]));
@@ -161,15 +164,29 @@ $('next').onclick=()=>{if(st.tab==1)return go(2);if(st.s<4){st.s++;save();statio
 function graphs(){const R=[['א','FSH'],['ב','LH'],['ג','E'],['ד','P']],H={FSH:'עקומה א: עולה מעט בתחילת המחזור, כשזקיקים מתחילים לגדול.',LH:'עקומה ב: שיא חד סביב הביוץ.',E:'עקומה ג: השיא לפני הביוץ, כשהזקיק גדול.',P:'עקומה ד: נמוכה מאוד לפני הביוץ וגבוהה כשהגופיף הצהוב פעיל.'};
  $('left').innerHTML=`<h2>איזה הורמון מתאר כל גרף?</h2><p style="margin:0">השמות נעלמו. היעזרו במצב הזקיק והרירית באותם ימים, ובחרו שם לכל עקומה.</p>${R.map(([l,k])=>`<div class="row"><strong>${l}</strong><select data-k="${k}" aria-label="עקומה ${l}" class="${st.g[k]?(st.g[k]==k?'ok':'no'):''}" ${st.g[k]==k?'disabled':''}><option value="">בחירת הורמון</option>${['P','LH','FSH','E'].map(o=>`<option value="${o}" ${st.g[k]==o?'selected':''}>${N[o]}</option>`).join('')}</select></div>${st.g[k]?`<p class="f ${st.g[k]==k?'g1':'b1'}" style="margin:0 48px 0 0">${st.g[k]==k?'✓ נכון. '+H[k].replace(/^.*?: /,''):'✗ עוד לא. רמז: '+H[k].replace(/^.*?: /,'')}</p>`:''}`).join('')}${gDone()?'<div class="q"><b>כל הגרפים זוהו 👏</b>שימו לב לסדר השיאים: אסטרוגן, אחריו LH, ואחריהם פרוגסטרון.</div>':''}`;
  $('next').hidden=!gDone();$('next').textContent='למשימה 3: מסדרים';
- $('left').querySelectorAll('select').forEach(e=>e.onchange=()=>{const k=e.dataset.k;if(!e.value)return;st.g[k]=e.value;if(e.value!=k)st.miss++;save();graphs();draw()})}
+ $('left').querySelectorAll('select').forEach(e=>e.onchange=()=>{const k=e.dataset.k;if(!e.value)return;st.g[k]=e.value;if(e.value!=k){st.miss++;(st.gw[k]=st.gw[k]||[]).includes(e.value)||st.gw[k].push(e.value)}save();graphs();draw()})}
+function feedback(){
+ const L=[],dn=S.map((z,s)=>s).filter(good),bad=s=>S[s].q.map((q,j)=>[q,st.a[s+'-'+j]]).filter(([q,a])=>a&&a.includes(q[2])&&a[0]!=q[2]);
+ let f=0,t=0;S.forEach((z,s)=>z.q.forEach((q,j)=>{t++;const a=st.a[s+'-'+j];if(a&&a[0]==q[2])f++}));
+ const GN=['FSH','LH','E','P'].filter(k=>st.gw[k]),p=(f+4-GN.length+EV.length-st.ow.length)/(t+4+EV.length),all=doneN()==5&&gDone();
+ if(all)L.push(['h',p==1?'הכול נכון כבר בניסיון הראשון. שליטה מלאה בחומר! 🏆':p>=.8?'ידע טוב מאוד. נשאר לחזק כמה נקודות.':p>=.5?'יש בסיס טוב, ויש כמה נושאים שכדאי לחזור עליהם.':'זו התחלה. כדאי לעבור על ההסברים כאן ולנסות שוב.']);
+ const ok=dn.filter(s=>!bad(s).length).map(s=>S[s].t);if(gDone()&&!GN.length)ok.push('זיהוי ארבעת הגרפים');if(!st.ow.length)ok.push('סדר האירועים במחזור');
+ if(ok.length){L.push(['t','✅ מה כבר ידוע היטב']);ok.forEach(x=>L.push(['p','• '+x]))}
+ if(S.some((z,s)=>bad(s).length)){L.push(['t','🔁 על מה כדאי לחזור']);S.forEach((z,s)=>bad(s).forEach(([q,a])=>L.push(['i',q[0],'בחרת: '+a.filter(i=>i!=q[2]).map(i=>q[1][i]).join(', ')+'.','התשובה הנכונה: '+q[1][q[2]]+'. '+q[3]])))}
+ if(GN.length){L.push(['t','📈 זיהוי גרפים']);const G={FSH:'עלייה קטנה בתחילת המחזור, כשזקיקים מתחילים לגדול, ועלייה נוספת סביב הביוץ.',LH:'שיא חד סביב הביוץ.',E:'שיא לפני הביוץ, כשהזקיק גדול, ועלייה מתונה נוספת כשהגופיף הצהוב פעיל.',P:'רמה נמוכה מאוד לפני הביוץ, ורמה גבוהה כשהגופיף הצהוב פעיל.'};GN.forEach(k=>L.push(['i','הגרף של '+N[k],'בחרת: '+st.gw[k].map(x=>N[x]).join(', ')+'.','איך מזהים: '+G[k]]))}
+ if(st.ow.length){L.push(['t','🔢 סדר האירועים']);st.ow.slice().sort((a,b)=>a-b).forEach(i=>L.push(['i',(i+1)+'. '+EV[i],'',i?'האירוע הזה מגיע מיד אחרי: '+EV[i-1]+'.':'זה האירוע הראשון ברצף.']))}
+ return L}
+const fbHtml=L=>L.map(x=>x[0]=='h'?`<p><b>${x[1]}</b></p>`:x[0]=='t'?`<h3>${x[1]}</h3>`:x[0]=='p'?`<p>${x[1]}</p>`:`<div class="ri"><b>${x[1]}</b>${x[2]?`<span class="wr">${x[2]}</span>`:''}<span>${x[3]}</span></div>`).join('');
+const fbText=L=>L.map(x=>x[0]=='i'?'• '+[x[1],x[2],x[3]].filter(Boolean).join('\n  '):x[0]=='t'?'\n'+x[1]:x[1]).join('\n');
 function order(){const n=st.o,end=n==EV.length;
  let h=`<h2>${end?'הרצף המלא של המחזור':'מה קורה קודם?'}</h2><p style="margin:0">${end?'':'לחצו על האירועים לפי הסדר, מתחילת המחזור ועד סופו.'}</p>${n?`<ol class="done">${EV.slice(0,n).map(e=>`<li>${e}</li>`).join('')}</ol>`:''}`;
  if(!end)h+=`<div class="ord">${SH.filter(i=>i>=n).map(i=>`<button data-i="${i}">${EV[i]}</button>`).join('')}</div><p class="f b1" id="om" role="status"></p>`;
  else{let t=0,f=0;S.forEach((z,s)=>z.q.forEach((q,j)=>{t++;const a=st.a[s+'-'+j];if(a&&a[0]==q[2])f++}));const all=doneN()==5&&gDone();
-  h+=`<div class="sum"><h2>${all?'הסימולציה הושלמה 🎉':'משימה 3 הושלמה'}</h2>${all?'':'<p>נשארו עוד משימות פתוחות. אפשר לחזור אליהן בלשוניות למעלה.</p>'}<p>תשובות נכונות בניסיון ראשון במשימה 1: <b>${f} מתוך ${t}</b><br>ניסיונות חוזרים במשימה 2: <b>${st.miss}</b><br>ניסיונות חוזרים במשימה 3: <b>${st.om}</b></p><p style="margin:0">אפשר לצלם את המסך ולשלוח.</p></div>`}
+  h+=`<div class="sum"><h2>${all?'הסימולציה הושלמה 🎉':'משימה 3 הושלמה'}</h2>${all?'':'<p>נשארו עוד משימות פתוחות. אפשר לחזור אליהן בלשוניות למעלה.</p>'}<p>תשובות נכונות בניסיון ראשון במשימה 1: <b>${f} מתוך ${t}</b><br>ניסיונות חוזרים במשימה 2: <b>${st.miss}</b><br>ניסיונות חוזרים במשימה 3: <b>${st.om}</b></p></div><section class="sumfb" id="sumfb"><h2>📋 המשוב האישי שלך</h2>${fbHtml(feedback())}</section><p>📽️ לחזרה על החומר: <a href="lesson5.html">שיעור 5: מחזור הייחום, כולל גרף המחזור באישה</a></p><label>שם: <input id="nm" autocomplete="off" placeholder="כתבו כאן את השם"></label><p style="font-size:15px;margin:6px 0 0">אפשר להעתיק את המשוב ולשלוח למורה. השם והמשוב לא נשלחים לאתר.</p><button class="go" id="cp">העתקת המשוב</button>`}
  h+=`<button class="go sec" id="rs">להתחיל הכול מחדש</button>`;$('order').innerHTML=h;
- $('rs').onclick=()=>{st={tab:0,s:0,a:{},miss:0,g:{},o:0,om:0,day:1};shown=1;save();go(0)};
- $('order').querySelectorAll('.ord button').forEach(b=>b.onclick=()=>{if(+b.dataset.i==st.o){st.o++;save();order()}else{st.om++;save();b.classList.remove('shake');void b.offsetWidth;b.classList.add('no','shake');$('om').textContent=st.o?`עוד לא. מה קורה מיד אחרי: "${EV[st.o-1]}"?`:'עוד לא. חפשו את ההורמון שעולה בתחילת המחזור.'}})}
+ const cp=$('cp');if(cp)cp.onclick=()=>{const v=$('nm').value.trim(),t=document.title+'\n'+(v?'שם: '+v+'\n':'')+fbText(feedback()),no=()=>{cp.textContent='ההעתקה לא הצליחה, אפשר לצלם את המסך'};try{navigator.clipboard.writeText(t).then(()=>{cp.textContent='המשוב הועתק ✓'},no)}catch(e){no()}};
+ $('rs').onclick=()=>{st={tab:0,s:0,a:{},miss:0,g:{},o:0,om:0,gw:{},ow:[],day:1};shown=1;save();go(0)};
+ $('order').querySelectorAll('.ord button').forEach(b=>b.onclick=()=>{if(+b.dataset.i==st.o){st.o++;save();order()}else{st.om++;st.ow.includes(st.o)||st.ow.push(st.o);save();b.classList.remove('shake');void b.offsetWidth;b.classList.add('no','shake');$('om').textContent=st.o?`עוד לא. מה קורה מיד אחרי: "${EV[st.o-1]}"?`:'עוד לא. חפשו את ההורמון שעולה בתחילת המחזור.'}})}
 function go(t){st.tab=t;save();[0,1,2].forEach(i=>$('t'+i).setAttribute('aria-selected',i==t));$('lab').hidden=t==2;$('order').hidden=t!=2;
  if(t==2)order();else{t?graphs():station();shown=lim();st.day=Math.min(st.day,Math.floor(shown));draw()}scrollTo(0,0)}
 [0,1,2].forEach(i=>$('t'+i).onclick=()=>go(i));
