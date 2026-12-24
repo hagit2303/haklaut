@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>הורמוני המחזור החודשי</title>
+<meta name="description" content="סימולציה להשלמה: הורמוני המחזור החודשי, הזקיק ורירית הרחם">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--plum:#5a1140;--rose:#fbe4ea;--ink:#2a1522;--fsh:#0b7a80;--lh:#d1440c;--e:#b3206d;--p:#946300;--ok:#1c7a43;--no:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Rubik,Arial,sans-serif;overflow-x:clip}
+header{background:var(--plum);color:#fff;padding:18px 16px 0}
+.w{max-width:1180px;margin:auto}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0 0 6px;font-weight:800}
+header p{margin:0 0 14px;max-width:60ch}
+nav{display:flex;gap:6px}
+nav button{flex:1;border:0;background:#7a2a5c;color:#fff;border-radius:12px 12px 0 0;padding:10px 6px;min-height:48px;font:500 16px/1.2 Rubik,Arial;cursor:pointer}
+nav button[aria-selected=true]{background:#fff;color:var(--plum);font-weight:700}
+main{padding:18px 16px 30px}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:26px;align-items:start}
+.fig{position:sticky;top:10px}
+@media(max-width:860px){.g{grid-template-columns:minmax(0,1fr)}.fig{position:static}}
+h2{font-size:25px;line-height:1.2;margin:4px 0 6px}
+.steps{display:flex;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.steps li{flex:1;height:9px;border-radius:9px;background:#ecd9e2}.steps .d{background:var(--ok)}.steps .n{background:var(--plum)}
+.q{background:var(--rose);border-radius:16px;padding:14px;margin:12px 0}
+.q b{display:block;font-weight:700;margin-bottom:8px}
+.o{display:grid;gap:8px}
+.o button,.ord button{font:500 16px/1.35 Rubik,Arial;text-align:right;background:#fff;color:var(--ink);border:2px solid #dcb8c8;border-radius:12px;padding:10px 12px;min-height:46px;cursor:pointer}
+.o button:hover:enabled,.ord button:hover:enabled{border-color:var(--plum)}
+button:disabled{cursor:default}
+.o .ok,.ord .ok{background:#e2f4e8;border-color:var(--ok);color:#0e4d28;opacity:1}
+.o .no,.ord .no{background:#fde8e6;border-color:var(--no);color:#7c1812}
+.f{margin:8px 0 0;font-size:16px}.f.g1{color:#0e4d28}.f.b1{color:#7c1812}
+.go{font:700 18px Rubik,Arial;background:var(--plum);color:#fff;border:0;border-radius:14px;padding:13px 22px;min-height:50px;cursor:pointer;width:100%;margin-top:8px}
+.sec{background:#fff;color:var(--plum);border:2px solid var(--plum)}
+:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+svg{display:block;width:100%}
+.day{background:#f7f1f4;border-radius:16px;padding:12px 14px;margin-top:8px}
+.day label{font-weight:700;font-size:19px}
+input[type=range]{width:100%;height:36px;accent-color:var(--plum);direction:ltr;margin:0}
+.day p{margin:2px 0 0;min-height:3.1em}
+.row{display:flex;align-items:center;gap:10px;margin:10px 0;flex-wrap:wrap}
+.row strong{width:38px;height:38px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font-size:19px}
+select{flex:1;font:500 16px Rubik,Arial;min-height:46px;border:2px solid #dcb8c8;border-radius:12px;padding:6px 10px;background:#fff;color:var(--ink)}
+select.ok{border-color:var(--ok);background:#e2f4e8}select.no{border-color:var(--no);background:#fde8e6}
+.ord{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:12px}
+ol.done{padding:0 26px 0 0;margin:10px 0}ol.done li{background:#e2f4e8;border-radius:10px;padding:8px 12px;margin:6px 0}
+.sum{background:var(--plum);color:#fff;border-radius:18px;padding:18px;margin-top:14px}.sum h2{margin-top:0}
+footer{background:var(--rose);padding:16px;font-size:15px}
+.shake{animation:s .3s}@keyframes s{30%{transform:translateX(6px)}60%{transform:translateX(-6px)}}
+@media(prefers-reduced-motion:reduce){.shake{animation:none}}
+[hidden]{display:none!important}
+</style></head><body>
+<nav aria-label="חזרה" style="display:flex;flex-wrap:wrap;gap:8px;padding:8px 12px;background:#fff;border-bottom:1px solid #d9ccb6;font-size:16px;font-weight:700"><a href="index.html#simulations" style="color:#2f6b4f;padding:8px 6px">↩ חזרה ליחידת הרבייה</a><a href="../index.html" style="color:#2f6b4f;padding:8px 6px">🏠 לדף הבית</a></nav>
+<header><div class="w"><h1>הורמוני המחזור החודשי</h1>
+<p>עונים לפי הסדר, והגרפים נבנים עם ההתקדמות. טעות? מקבלים הסבר ומנסים שוב.</p>
+<nav role="tablist"><button role="tab" id="t0">1. משלימים</button><button role="tab" id="t1">2. מזהים גרפים</button><button role="tab" id="t2">3. מסדרים</button></nav></div></header>
+<main class="w">
+<div class="g" id="lab"><section id="left" aria-live="polite"></section>
+<section class="fig" id="fig"><svg id="c" role="img" aria-label="גרפים לאורך 28 ימים: הורמוני יותרת המוח, הזקיק בשחלה, הורמוני השחלה ועובי רירית הרחם"></svg>
+<div class="day"><label for="d" id="dl"></label><input type="range" id="d" min="1" max="28" step="1"><p id="dt"></p></div>
+<button class="go" id="next" hidden>לשלב הבא</button></section></div>
+<section id="order" hidden></section>
+</main>
+<footer><div class="w">הסימולציה מתארת מחזור ממוצע של 28 ימים באדם. אורך המחזור משתנה בין נשים ובין מחזורים. הגרפים סכמטיים: כל עקומה מראה עלייה וירידה, ולא ריכוזים מדויקים בדם.<br>🌱 הכפר הירוק</div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+const S=[
+{t:'FSH מתחיל את המחזור',r:'ימים 1 עד 5',to:6,i:'יום 1 הוא היום הראשון של הווסת. באותם ימים מתחיל בשחלה תהליך חדש.',q:[
+ ['איזה הורמון עולה בתחילת המחזור ומשפיע על הזקיקים בשחלה?',['פרוגסטרון','FSH','LH'],1,'FSH הוא "הורמון מעורר זקיק". רמתו עולה מעט בתחילת המחזור.','רמז: האות F היא קיצור של Follicle, כלומר זקיק.'],
+ ['מאיפה מופרש FSH?',['מיותרת המוח (היפופיזה)','מהזקיק שבשחלה','מרירית הרחם'],0,'יותרת המוח מפרישה FSH לדם, והדם מוביל אותו אל השחלה.','רמז: הבלוטה הזאת נמצאת בבסיס המוח, ולא באגן.'],
+ ['מה עושה FSH?',['גורם לביוץ','גורם להתפרקות רירית הרחם','גורם לגדילה ולהבשלה של זקיקים בשחלה'],2,'בהשפעת FSH גדלים כמה זקיקים. בדרך כלל רק אחד מהם מגיע להבשלה מלאה.','רמז: איבר המטרה של FSH הוא השחלה, והוא פועל על הזקיקים.']]},
+{t:'הזקיק מפריש אסטרוגן',r:'ימים 6 עד 13',to:13,i:'הזקיק גדל, ותאי הזקיק מפרישים לדם הורמון.',q:[
+ ['איזה הורמון מופרש מהזקיק הגדל?',['אסטרוגן','FSH','LH'],0,'ככל שהזקיק גדל, הוא מפריש יותר אסטרוגן.','רמז: FSH ו־LH מופרשים מיותרת המוח, ולא מהשחלה.'],
+ ['מה עושה האסטרוגן לרירית הרחם?',['גורם להתפרקות שלה','גורם לה להיבנות מחדש ולהתעבות','אין לו השפעה על הרירית'],1,'אחרי הווסת הרירית דקה. בהשפעת האסטרוגן תאי הרירית מתחלקים והיא מתעבה.','רמז: אחרי הווסת הרירית דקה. מה קורה לעובי שלה עד יום 14?'],
+ ['רמת האסטרוגן גבוהה מאוד לקראת אמצע המחזור. מה קורה בעקבות זאת?',['הפרשת LH נפסקת','נוצר גופיף צהוב מיד','הפרשת LH מיותרת המוח עולה בחדות'],2,'זהו משוב חיובי: רמה גבוהה וממושכת של אסטרוגן גורמת לעלייה חדה בהפרשת LH.','רמז: חשבו מה קורה ביותרת המוח ממש לפני יום 14.']]},
+{t:'שיא LH וביוץ',r:'סביב יום 14',to:15,i:'באמצע המחזור רמתו של הורמון אחד עולה בחדות ומגיעה לשיא.',q:[
+ ['איזה הורמון מגיע לשיא חד סביב יום 14?',['פרוגסטרון','LH','אסטרוגן'],1,'זהו שיא ה־LH. גם רמת FSH עולה באותו זמן, אבל פחות.','רמז: ההורמון מופרש מיותרת המוח, בעקבות רמה גבוהה של אסטרוגן.'],
+ ['מה גורם שיא ה־LH?',['ביוץ: הזקיק הבשל נקרע והביצית משתחררת','תחילת וסת','גדילה של זקיקים קטנים חדשים'],0,'הביוץ מתרחש בתוך כיממה וחצי מתחילת העלייה החדה ב־LH.','רמז: באותו זמן יש בשחלה זקיק בשל ובתוכו ביצית.'],
+ ['לאן עוברת הביצית מיד אחרי הביוץ?',['ישירות לנרתיק','נשארת בשחלה','לחצוצרה'],2,'משפך החצוצרה קולט את הביצית. אם מתרחשת הפריה, היא מתרחשת בחצוצרה.','רמז: זה הצינור שמחבר בין אזור השחלה לרחם.']]},
+{t:'הגופיף הצהוב מפריש פרוגסטרון',r:'ימים 15 עד 25',to:25,i:'הביצית יצאה, אבל שארית הזקיק נשארה בשחלה.',q:[
+ ['ממה נוצר הגופיף הצהוב?',['מתאי הזקיק שנשארו בשחלה אחרי הביוץ','מהביצית שהשתחררה','מרירית הרחם'],0,'בהשפעת LH תאי הזקיק שנשארו בשחלה הופכים לגופיף צהוב.','רמז: הגופיף הצהוב נמצא בשחלה, במקום שבו היה הזקיק.'],
+ ['איזה הורמון מפריש בעיקר הגופיף הצהוב?',['FSH','LH','פרוגסטרון'],2,'הגופיף הצהוב מפריש פרוגסטרון, וגם אסטרוגן. לכן האסטרוגן עולה שוב, עלייה מתונה.','רמז: זה ההורמון שרמתו נמוכה מאוד עד הביוץ.'],
+ ['מה עושה הפרוגסטרון לרירית הרחם?',['גורם להתפרקות שלה','הרירית נשארת עבה, עשירה בכלי דם ומפרישה חומרי הזנה','הופך אותה לדקה'],1,'במצב כזה עובר יכול להיקלט ברירית, אם הייתה הפריה.','רמז: הסתכלו על עובי הרירית בגרף אחרי יום 14.'],
+ ['איך משפיעה רמה גבוהה של פרוגסטרון (יחד עם אסטרוגן) על יותרת המוח?',['הפרשת FSH ו־LH מעוכבת','הפרשת FSH ו־LH עולה','אין השפעה'],0,'זהו משוב שלילי. לכן בשלב זה לא מבשיל זקיק חדש ואין ביוץ נוסף.','רמז: בדקו אם יש עוד שיא של LH אחרי יום 14.']]},
+{t:'אין היריון: מתחיל מחזור חדש',r:'ימים 26 עד 28',to:28,i:'לא נקלט עובר ברחם. מה קורה עכשיו?',q:[
+ ['מה קורה לגופיף הצהוב כשאין היריון?',['ממשיך לגדול','מתנוון','הופך לביצית'],1,'הגופיף הצהוב מתנוון כ־10 עד 14 ימים אחרי הביוץ.','רמז: הסתכלו מה קורה לפרוגסטרון, שהוא מפריש, בסוף המחזור.'],
+ ['מה קורה בעקבות זאת לרמות הפרוגסטרון והאסטרוגן?',['יורדות','עולות','לא משתנות'],0,'אין גופיף צהוב פעיל, ולכן רמות שני ההורמונים בדם יורדות.','רמז: הגופיף הצהוב הוא המקור של שני ההורמונים בשלב זה.'],
+ ['מה גורמת הירידה הזאת?',['ביוץ נוסף','עיבוי נוסף של הרירית','רירית הרחם מתפרקת ומתחילה וסת, ורמת FSH עולה שוב'],2,'העיכוב על יותרת המוח נחלש, FSH עולה, ומתחיל מחזור חדש.','רמז: מה קורה ביום 1 של המחזור?'],
+ ['ואם נקלט עובר ברחם?',['הגופיף הצהוב נשמר, הפרוגסטרון נשאר גבוה ואין וסת','הווסת מתחילה מוקדם יותר','רמת LH מגיעה לשיא נוסף'],0,'העובר והשליה המתפתחת מפרישים hCG. בהשפעתו הגופיף הצהוב נשמר וממשיך להפריש פרוגסטרון.','רמז: בהיריון הרירית אינה מתפרקת. איזה הורמון קשור לכך?']]}];
+const EV=['יותרת המוח מפרישה FSH','זקיקים גדלים בשחלה','הזקיק הגדל מפריש אסטרוגן, ורירית הרחם מתעבה','רמה גבוהה של אסטרוגן גורמת לשיא LH','ביוץ: הזקיק נקרע והביצית משתחררת','שארית הזקיק הופכת לגופיף צהוב','הגופיף הצהוב מפריש פרוגסטרון, והרירית נשארת עבה','אין היריון: הגופיף הצהוב מתנוון, ורמות האסטרוגן והפרוגסטרון יורדות','רירית הרחם מתפרקת ומתחילה וסת'];
+const SH=[4,7,1,8,0,5,2,6,3];
+const D=[[5,'וסת. שכבת הרירית מתפרקת. FSH עולה מעט, וזקיקים מתחילים לגדול.'],[9,'הזקיק גדל ומפריש אסטרוגן. הרירית נבנית מחדש.'],[13,'הזקיק כמעט בשל. האסטרוגן מגיע לשיא, ובעקבות זאת LH מתחיל לעלות בחדות.'],[14,'שיא LH ובעקבותיו ביוץ: הזקיק נקרע והביצית משתחררת.'],[18,'שארית הזקיק הופכת לגופיף צהוב, ורמת הפרוגסטרון עולה.'],[24,'הגופיף הצהוב פעיל. הפרוגסטרון גבוה, הרירית עבה, ו־FSH ו־LH נמוכים.'],[28,'אין היריון: הגופיף הצהוב מתנוון, הפרוגסטרון והאסטרוגן יורדים, והרירית עומדת להתפרק.']];
+const C={
+FSH:[[1,34],[3,42],[5,40],[9,25],[12,21],[14,52],[15.5,25],[18,15],[22,11],[26,16],[28,29]],
+LH:[[1,12],[7,14],[11,18],[12.5,32],[14,100],[15.5,26],[18,17],[22,13],[28,12]],
+E:[[1,8],[4,11],[7,22],[10,52],[12.7,100],[14.3,50],[15.7,35],[18,46],[21,60],[24,48],[27,17],[28,10]],
+P:[[1,4],[12,4],[14,9],[17,48],[21,100],[24,74],[27,20],[28,8]],
+R:[[1,80],[2.5,45],[5,14],[9,36],[14,70],[20,94],[25,100],[28,86]]};
+const N={FSH:'FSH',LH:'LH',E:'אסטרוגן',P:'פרוגסטרון'},K={FSH:'#0b7a80',LH:'#d1440c',E:'#b3206d',P:'#946300'};
+// אינטרפולציה מונוטונית: העקומה עוברת בנקודות בלי לחרוג מהן
+const mk=a=>{const n=a.length,s=[],m=[];for(let i=0;i<n-1;i++)s[i]=(a[i+1][1]-a[i][1])/(a[i+1][0]-a[i][0]);m[0]=s[0];m[n-1]=s[n-2];for(let i=1;i<n-1;i++)m[i]=s[i-1]*s[i]<=0?0:2*s[i-1]*s[i]/(s[i-1]+s[i]);
+return x=>{let i=0;while(i<n-2&&x>a[i+1][0])i++;const h=a[i+1][0]-a[i][0],t=(x-a[i][0])/h,u=t*t,v=u*t;return (2*v-3*u+1)*a[i][1]+(v-2*u+t)*h*m[i]+(3*u-2*v)*a[i+1][1]+(v-u)*h*m[i+1]}};
+const F={};for(const k in C)F[k]=mk(C[k]);
+let st={tab:0,s:0,a:{},miss:0,g:{},o:0,om:0,day:1};
+try{const v=JSON.parse(localStorage.getItem('horm1'));if(v&&v.a)st={...st,...v}}catch(e){}
+const save=()=>{try{localStorage.setItem('horm1',JSON.stringify(st))}catch(e){}};
+const good=(s)=>S[s].q.every((q,j)=>(st.a[s+'-'+j]||[]).includes(q[2]));
+const doneN=()=>{let n=0;while(n<5&&good(n))n++;return n};
+const lim=()=>{if(st.tab==1)return 28;const n=doneN();return n?S[n-1].to:1};
+let shown=lim(),raf=0;
+const fol=(x,y,d)=>{ // הזקיק והגופיף הצהוב לפי יום
+ if(d<14){const r=4+Math.pow((d-1)/12,1.3)*13;return `<circle cx="${x}" cy="${y}" r="${r}" fill="#f7c6d6" stroke="#b3206d" stroke-width="2"/>${d>6?`<circle cx="${x}" cy="${y}" r="${r*.62}" fill="#fff"/>`:''}<circle cx="${x-(d>6?r*.3:0)}" cy="${y}" r="${d>6?4:2.4}" fill="#5a1140"/>`}
+ if(d<15.5)return `<path d="M${x+7} ${y-12}A14 14 0 1 0 ${x+7} ${y+12}" fill="#f7c6d6" stroke="#b3206d" stroke-width="2.5"/><circle cx="${x+15}" cy="${y-9}" r="4.5" fill="#5a1140"/>`;
+ const r=d<20?11+(d-16)*1.2:d<24?16:Math.max(6,16-(d-23)*2),q=d>25;let p='';for(let i=0;i<9;i++){const a=i*.698;p+=`<circle cx="${x+Math.cos(a)*r*.72}" cy="${y+Math.sin(a)*r*.72}" r="${r*.38}"/>`}
+ return `<g fill="${q?'#e6dcc0':'#f6bd1f'}" stroke="${q?'#a89b74':'#946300'}" stroke-width="1">${p}</g><circle cx="${x}" cy="${y}" r="${r*.6}" fill="${q?'#e6dcc0':'#f6bd1f'}"/>`};
+function draw(){
+ const W=$('c').clientWidth||340,L=14,R=14,X=d=>L+(d-1)/27*(W-L-R),anon=st.tab==1,T=shown;
+ const y1=26,h=84,y2=y1+h+26,fh=46,y3=y2+fh+26,y4=y3+h+26,rh=70,H=y4+rh+44;let s='';
+ $('c').setAttribute('viewBox',`0 0 ${W} ${H}`);$('c').style.height=H+'px';
+ const tt=(y,t)=>`<text x="${W-R}" y="${y-8}" text-anchor="start" direction="rtl" font-size="14" font-weight="700" fill="#2a1522">${t}</text>`;
+ const bx=(y,h)=>`<rect x="${L}" y="${y}" width="${W-L-R}" height="${h}" rx="6" fill="#faf5f7"/>`;
+ s+=tt(y1,'🧠 הורמוני יותרת המוח')+bx(y1,h)+tt(y2,'הזקיק בשחלה')+bx(y2,fh)+tt(y3,'הורמוני השחלה')+bx(y3,h)+tt(y4,'עובי רירית הרחם')+bx(y4,rh);
+ const cur=(k,y)=>{let p='';for(let d=1;d<=T+.001;d+=.1)p+=(p?'L':'M')+X(d).toFixed(1)+' '+(y+h-4-F[k](d)*(h-12)/100).toFixed(1);return `<path d="${p}" fill="none" stroke="${anon?'#5a1140':K[k]}" stroke-width="3.2" stroke-linejoin="round"/>`};
+ const lb=(k,d,y,t,a)=>T>=d||(k=='LH'&&T>=14)?`<text x="${X(d)}" y="${y}" text-anchor="${a||'middle'}" font-size="15" font-weight="700" fill="${K[k]}" stroke="#faf5f7" stroke-width="4" paint-order="stroke">${t||N[k]}</text>`:'';
+ const lt=(d,y,t)=>`<circle cx="${X(d)}" cy="${y}" r="12" fill="#5a1140"/><text x="${X(d)}" y="${y+5}" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">${t}</text>`;
+ if(T>1){s+=cur('FSH',y1)+cur('LH',y1)+cur('E',y3)+cur('P',y3)}
+ if(anon)s+=lt(3,y1+h-58,'א')+lt(16,y1+18,'ב')+lt(10,y3+22,'ג')+lt(23.7,y3+15,'ד');
+ else s+=lb('FSH',3.5,y1+h-46)+lb('LH',W<480?16:15.4,y1+18,0,'start')+lb('E',8.6,y3+28)+lb('P',W<480?16.6:17.6,y3+15);
+ for(const d of [1.4,4,6.7,9.3,11.9,14.5,17.4,20.4,23.4,26.6])if(d<=T+.6&&T>1)s+=`<g transform="translate(${X(d)} ${y2+fh/2}) scale(${W<480?.72:1})">${fol(0,0,d)}</g>`;
+ if(T>1){let p=`M${X(1)} ${y4+rh}`,v='';const Y=d=>y4+rh-6-F.R(d)*(rh-16)/100;for(let d=1;d<=T+.001;d+=.2)p+=`L${X(d).toFixed(1)} ${Y(d).toFixed(1)}`;p+=`L${X(T)} ${y4+rh}Z`;
+ s+=`<path d="${p}" fill="#ee9db0"/>`;
+ for(let d=6;d<=T-.3;d+=1.1){let q=`M${X(d)} ${y4+rh-4}`,b=y4+rh-4,t=Y(d)+6,i=0;for(let y=b;y-6>t;y-=6)q+=`q${i++%2?-5:5} -3 0 -6`;v+=`<path d="${q}" fill="none" stroke="#a3122f" stroke-width="1.6"/>`}
+ for(const d of [1.6,2.7,3.8,4.8])if(d<T)v+=`<path d="M${X(d)} ${Y(d)-13}q5 7 0 10q-5 -3 0 -10" fill="#a3122f"/>`;s+=v}
+ if(T<28)s+=`<rect x="${X(T)}" y="${y1}" width="${W-R-X(T)}" height="${y4+rh-y1}" fill="#fff" opacity=".55"/><text x="${(X(T)+W-R)/2}" y="${y1+h/2+5}" text-anchor="middle" font-size="24" fill="#8d6b7d">?</text><text x="${(X(T)+W-R)/2}" y="${y3+h/2+5}" text-anchor="middle" font-size="24" fill="#8d6b7d">?</text>`;
+ for(const d of [1,5,10,14,20,25,28])s+=`<text x="${X(d)}" y="${y4+rh+17}" text-anchor="middle" font-size="13" fill="#2a1522" ${d==14?'font-weight="700"':''}>${d}</text>`;
+ s+=`<text x="${W/2}" y="${y4+rh+36}" text-anchor="middle" direction="rtl" font-size="14" fill="#2a1522">יום במחזור</text>`;
+ for(const [y,q] of [[y1,h],[y2,fh],[y3,h],[y4,rh]])s+=`<line x1="${X(st.day)}" x2="${X(st.day)}" y1="${y}" y2="${y+q}" stroke="#2a1522" stroke-width="1.6" stroke-dasharray="4 3"/>`;
+ $('c').innerHTML=s;
+ $('d').max=Math.max(2,Math.floor(T));$('d').disabled=T<2;$('d').value=st.day;$('dl').textContent=`יום ${st.day} במחזור`;
+ $('dt').textContent=anon&&!gDone()?'גררו את הסמן ובדקו מה קורה לזקיק ולרירית באותו יום.':T<2?'ענו על השאלות, והגרפים יתחילו להופיע כאן.':D.find(x=>st.day<=x[0])[1]}
+const gDone=()=>['FSH','LH','E','P'].every(k=>st.g[k]===k);
+function anim(){const to=lim();cancelAnimationFrame(raf);if(matchMedia('(prefers-reduced-motion:reduce)').matches||shown>=to){shown=to;st.day=Math.min(st.day,Math.floor(to));draw();return}
+ const a=shown,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1500);shown=a+(to-a)*k;st.day=Math.max(1,Math.floor(shown));draw();if(k<1)raf=requestAnimationFrame(f);else save()};raf=requestAnimationFrame(f)}
+function station(){const s=st.s,z=S[s],dn=doneN();
+ let h=`<ol class="steps" aria-label="שלב ${s+1} מתוך 5">${S.map((_,i)=>`<li class="${i==s?'n':i<dn?'d':''}"></li>`).join('')}</ol><div>שלב ${s+1} מתוך 5 · ${z.r}</div><h2>${good(s)?z.t:'מה קורה ב'+(s==2?'אמצע המחזור':s==0?'תחילת המחזור':z.r)+'?'}</h2><p style="margin:0">${z.i}</p>`;
+ for(let j=0;j<z.q.length;j++){const q=z.q[j],a=st.a[s+'-'+j]||[],ok=a.includes(q[2]);
+  h+=`<div class="q"><b>${q[0]}</b><div class="o">${q[1].map((o,i)=>`<button data-j="${j}" data-i="${i}" ${ok||a.includes(i)?'disabled':''} class="${a.includes(i)?(i==q[2]?'ok':'no'):''}">${a.includes(i)?(i==q[2]?'✓ ':'✗ '):''}${o}</button>`).join('')}</div>${ok?`<p class="f g1">${q[3]}</p>`:a.length?`<p class="f b1">${q[4]}</p>`:''}</div>`;
+  if(!ok)break}
+ if(s>0)h+=`<button class="go sec" id="back">לשלב הקודם</button>`;
+ $('left').innerHTML=h;
+ $('next').hidden=!good(s);$('next').textContent=s<4?'לשלב הבא':'למשימה 2: מזהים גרפים';
+ if($('back'))$('back').onclick=()=>{st.s--;save();station();top0()};
+ $('left').querySelectorAll('.o button').forEach(b=>b.onclick=()=>{const j=+b.dataset.j,i=+b.dataset.i,k=s+'-'+j;(st.a[k]=st.a[k]||[]).push(i);save();station();
+  if(good(s)){anim();$('fig').scrollIntoView({behavior:'smooth',block:'start'})}
+  else if(i==z.q[j][2]){const e=$('left').querySelectorAll('.q');e[e.length-1].scrollIntoView({behavior:'smooth',block:'nearest'})}})}
+const top0=()=>$('lab').scrollIntoView({behavior:'smooth',block:'start'});
+$('next').onclick=()=>{if(st.tab==1)return go(2);if(st.s<4){st.s++;save();station();top0()}else go(1)};
+function graphs(){const R=[['א','FSH'],['ב','LH'],['ג','E'],['ד','P']],H={FSH:'עקומה א: עולה מעט בתחילת המחזור, כשזקיקים מתחילים לגדול.',LH:'עקומה ב: שיא חד סביב הביוץ.',E:'עקומה ג: השיא לפני הביוץ, כשהזקיק גדול.',P:'עקומה ד: נמוכה מאוד לפני הביוץ וגבוהה כשהגופיף הצהוב פעיל.'};
+ $('left').innerHTML=`<h2>איזה הורמון מתאר כל גרף?</h2><p style="margin:0">השמות נעלמו. היעזרו במצב הזקיק והרירית באותם ימים, ובחרו שם לכל עקומה.</p>${R.map(([l,k])=>`<div class="row"><strong>${l}</strong><select data-k="${k}" aria-label="עקומה ${l}" class="${st.g[k]?(st.g[k]==k?'ok':'no'):''}" ${st.g[k]==k?'disabled':''}><option value="">בחירת הורמון</option>${['P','LH','FSH','E'].map(o=>`<option value="${o}" ${st.g[k]==o?'selected':''}>${N[o]}</option>`).join('')}</select></div>${st.g[k]?`<p class="f ${st.g[k]==k?'g1':'b1'}" style="margin:0 48px 0 0">${st.g[k]==k?'✓ נכון. '+H[k].replace(/^.*?: /,''):'✗ עוד לא. רמז: '+H[k].replace(/^.*?: /,'')}</p>`:''}`).join('')}${gDone()?'<div class="q"><b>כל הגרפים זוהו 👏</b>שימו לב לסדר השיאים: אסטרוגן, אחריו LH, ואחריהם פרוגסטרון.</div>':''}`;
+ $('next').hidden=!gDone();$('next').textContent='למשימה 3: מסדרים';
+ $('left').querySelectorAll('select').forEach(e=>e.onchange=()=>{const k=e.dataset.k;if(!e.value)return;st.g[k]=e.value;if(e.value!=k)st.miss++;save();graphs();draw()})}
+function order(){const n=st.o,end=n==EV.length;
+ let h=`<h2>${end?'הרצף המלא של המחזור':'מה קורה קודם?'}</h2><p style="margin:0">${end?'':'לחצו על האירועים לפי הסדר, מתחילת המחזור ועד סופו.'}</p>${n?`<ol class="done">${EV.slice(0,n).map(e=>`<li>${e}</li>`).join('')}</ol>`:''}`;
+ if(!end)h+=`<div class="ord">${SH.filter(i=>i>=n).map(i=>`<button data-i="${i}">${EV[i]}</button>`).join('')}</div><p class="f b1" id="om" role="status"></p>`;
+ else{let t=0,f=0;S.forEach((z,s)=>z.q.forEach((q,j)=>{t++;const a=st.a[s+'-'+j];if(a&&a[0]==q[2])f++}));const all=doneN()==5&&gDone();
+  h+=`<div class="sum"><h2>${all?'הסימולציה הושלמה 🎉':'משימה 3 הושלמה'}</h2>${all?'':'<p>נשארו עוד משימות פתוחות. אפשר לחזור אליהן בלשוניות למעלה.</p>'}<p>תשובות נכונות בניסיון ראשון במשימה 1: <b>${f} מתוך ${t}</b><br>ניסיונות חוזרים במשימה 2: <b>${st.miss}</b><br>ניסיונות חוזרים במשימה 3: <b>${st.om}</b></p><p style="margin:0">אפשר לצלם את המסך ולשלוח.</p></div>`}
+ h+=`<button class="go sec" id="rs">להתחיל הכול מחדש</button>`;$('order').innerHTML=h;
+ $('rs').onclick=()=>{st={tab:0,s:0,a:{},miss:0,g:{},o:0,om:0,day:1};shown=1;save();go(0)};
+ $('order').querySelectorAll('.ord button').forEach(b=>b.onclick=()=>{if(+b.dataset.i==st.o){st.o++;save();order()}else{st.om++;save();b.classList.remove('shake');void b.offsetWidth;b.classList.add('no','shake');$('om').textContent=st.o?`עוד לא. מה קורה מיד אחרי: "${EV[st.o-1]}"?`:'עוד לא. חפשו את ההורמון שעולה בתחילת המחזור.'}})}
+function go(t){st.tab=t;save();[0,1,2].forEach(i=>$('t'+i).setAttribute('aria-selected',i==t));$('lab').hidden=t==2;$('order').hidden=t!=2;
+ if(t==2)order();else{t?graphs():station();shown=lim();st.day=Math.min(st.day,Math.floor(shown));draw()}scrollTo(0,0)}
+[0,1,2].forEach(i=>$('t'+i).onclick=()=>go(i));
+$('d').oninput=e=>{cancelAnimationFrame(raf);shown=lim();st.day=+e.target.value;draw()};
+const ro=new ResizeObserver(()=>{if(!$('lab').hidden)draw()});ro.observe($('fig'));
+go(st.tab);
+}</script></body></html>
